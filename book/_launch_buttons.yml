@@ -1,0 +1,9 @@
+buttons:
+  - type: dropdown
+    label: Language
+    items:
+      - label: English
+        url: https://teachbooks.io/BSc_Research_Ethics_for_Personal_Data/
+
+      - label: Nederlands
+        url: https://teachbooks.io/BSc_Research_Ethics_for_Personal_Data-NL/
