@@ -18,7 +18,8 @@ sphinx:                                              # Options passed on to the 
     - teachbooks_favourites                          # Gives you a starter package of extensions to use in your open interactive learning material, replace with individual extensions if you prefer some extensions not to be included (https://github.com/TeachBooks/TeachBooks-Favourites)
     - sphinx_tudelft_theme                           # Add TU Delft theme: https://teachbooks.io/manual/external/Sphinx-TUDelft-theme/README.html
     - sphinx_apa_references                          # Add APA referencing: https://github.com/TeachBooks/Sphinx-APA-References
-
+    - sphinx-launch-buttons
+    
   config:
     language: en                                     # Defines language (English) of everything except the content itself. For Dutch: replace with `nl`, configuration part of Sphinx (https://www.sphinx-doc.org/en/master/index.html)
     html_js_files:
