@@ -1,7 +1,7 @@
 
 # `< Research Ethics for Personal Data>`
 
-`<This repository holds the text and images for the data literacy mini-module "BSc Research Ethics for Personal Data">`
+`<This repository holds the text, links to quizzes, and images for the data literacy mini-module "BSc Research Ethics for Personal Data">`
 
 ## Contributors
 - `<Paige Folsom, Narmin Rzayeva, Janine Strandberg, Nicolas Dintzner>`
