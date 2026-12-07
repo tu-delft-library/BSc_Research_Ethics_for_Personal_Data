@@ -1,12 +1,12 @@
-# Inleiding
+# Introduction
 
-## Welkom! 
+## Welcome! 
 
-Ga je in het kader van je bacheloropleiding opdrachten maken of onderzoek uitvoeren met gegevens van of over mensen? Zo ja, dan zul je **tijdens je onderzoek** waarschijnlijk met **persoonsgegeven**s werken, en dan is deze minimodule precies wat je nodig hebt! Deze informatie is ook nuttig voor je afstudeerproject of scriptie. Met dit materiaal leer je op ethische wijze met persoonsgegevens om te gaan. 
+As part of your bachelor's coursework, are you going to do assignments or conduct research using data from or about people?  If yes, you'll likely be working with **personal data in research**, and this mini-module is meant for you! This information will also be useful for your Bachelor's End Project or thesis project. These materials will teach you to work ethically with personal data. 
 
  
 
-## Leerdoelen per deel   
+## Learning Goals by Section     
 
 By participating in this mini-module, we hope you will develop an awareness of key concepts related to personal data. We want you to develop an **ethical mindset** to design and conduct research in a responsible manner, prioritizing the safety of your study participants. We want you to internalize a series of **guiding questions** that ethical researchers ask themselves whenever they work with human research subjects. Specifically, the mini-module will target these learning goals:
 
