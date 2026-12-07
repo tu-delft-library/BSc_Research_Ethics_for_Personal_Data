@@ -5,7 +5,7 @@ buttons:
           </svg>
     items:
       - label: English
-        url: https://teachbooks.io/BSc_Research_Ethics_for_Personal_Data/EN
+        url: https://tu-delft-library.github.io/BSc_Research_Ethics_for_Personal_Data/EN
 
       - label: Nederlands
-        url: https://teachbooks.io/BSc_Research_Ethics_for_Personal_Data-NL/
+        url: https://tu-delft-library.github.io/BSc_Research_Ethics_for_Personal_Data/NL
