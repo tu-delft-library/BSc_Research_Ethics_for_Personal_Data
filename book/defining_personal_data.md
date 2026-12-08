@@ -125,12 +125,12 @@ Check your understanding of personal data and directly vs. indirectly identifiab
 <br>
 
 ### Practice A:
-```{h5p} https://tudelft.h5p.com/content/1292809548674926597
+```{h5p} https://tudelft.h5p.com/content/1293075564693972827
 ```
 <br> 
 
 ### Practice B: 
-```{h5p} https://tudelft.h5p.com/content/1292841485144039237
+```{h5p} https://tudelft.h5p.com/content/1293075561334804247
 ```
 <br>
 
