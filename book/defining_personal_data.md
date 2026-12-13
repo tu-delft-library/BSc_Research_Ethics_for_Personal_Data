@@ -1,127 +1,132 @@
-# I. Defining Personal Data 
+# I. Definitie van persoonsgegevens 
 
-## Defining Personal Data 	 
+## Definitie van persoonsgegevens 	 
 
-Researchers who collect personal data from people must adhere to the General Data Protection Regulation (**GDPR**), or *Algemene verordening gegevensbescherming* (*AVG*), which establishes legal guidelines for working with human research data within the European Union. We will not delve into the details of the GDPR in this mini-module, but the explanations and recommendations shared within this mini-module are in accordance with the law. 
+Onderzoekers die persoonsgegevens van mensen verzamelen, moeten zich houden aan de *Algemene verordening gegevensbescherming (AVG)*, die wettelijke richtlijnen vaststelt voor het omgaan met onderzoeksgegevens van personen binnen de Europese Unie. We gaan in deze minimodule niet in op de details van de AVG, maar de uitleg en aanbevelingen in deze minimodule zijn wel in overeenstemming met de wet.
 <br>
 
-:::{card} Definition of PERSONAL DATA:
+:::{card} Definitie van PERSOONSGEGEVENS:
 :class-card: text-center
-Any information that can be traced back to a unique person
+Alle informatie die kan worden herleid tot een specifieke persoon
 :::
 <br>
 
-Let's enhance our understanding through examples. Scroll across the carousel below to see a variety of examples of personal data:   
+Een paar voorbeelden maken dit duidelijker. Blader door de onderstaande carrousel om verschillende voorbeelden van persoonsgegevens te bekijken:
 
 ::::{card-carousel} 4
 :margin: 4
 
-:::{card} An IP address (if it's associated with a person)
+:::{card} Een IP-adres (als dit aan een persoon is gekoppeld)
 :img-bottom: graphics/IP_address.png
 :::
-:::{card} A patient's heart rate 
+:::{card} De hartslag van een patiënt 
 :img-bottom: graphics/Heartrate.png
 :::
-:::{card} A social media post 
+:::{card} Een bericht op sociale media 
 :img-bottom: graphics/Social_media_post.png
 :::
-:::{card} An online review of a restaurant 
+:::{card} Een online recensie van een restaurant 
 :img-bottom: graphics/restaurant_review.png
 :::
-:::{card} Raw transcripts from an interview 
+:::{card} Ruwe transcripties van een interview 
 :img-bottom: graphics/Interview_transcripts.png
 ::::
- <p style="font-size: x-small;"><em>"Personal data icons" by TU Delft Library - Education Support is licensed under <a href="https://creativecommons.org/licenses/by/4.0/"target="_blank">CC BY 4.0</a></em></p>
+ <p style="font-size: x-small;"><em>""Pictogrammen voor persoonsgegevens" door TU Delft Library - Education Support valt onder <a href="https://creativecommons.org/licenses/by/4.0/"target="_blank">CC BY 4.0</a></em></p>
 <br>
 
-These pieces of information are personal data because they can be **directly** or **indirectly** traced back to a single person. Keep in mind that supporting documents or administrative artefacts used to organise a study can also contain personal data. For example, a contact list with the emails of research participants is considered personal data, as are copies of forms that research participants sign to give their consent to participate in the study (informed consent forms). 
+Dit zijn allemaal persoonsgegevens, omdat ze **direct** of **indirect** tot één persoon kunnen worden herleid. Houd er rekening mee dat ondersteunende documenten of administratieve stukken die worden gebruikt om een onderzoek te organiseren, ook persoonsgegevens kunnen bevatten. Zo wordt een contactlijst met de e-mailadressen van deelnemers aan het onderzoek beschouwd als persoonsgegevens, net als kopieën van formulieren die deelnemers ondertekenen om toestemming te geven voor deelname aan het onderzoek (toestemmingsformulieren).
 <br>
  
-## Direct Identifiers
-**Direct identifiers** (also called **directly identifiable personal information**) are pieces of personal data that are unique to an individual. A direct identifier standing alone is enough to directly identify an individual research participant. If a direct identifier is accidentally leaked, **the risk of exposing a participant’s identity and private information is high**. Therefore, direct identifiers should be treated with caution. Scroll across the carousel below to see examples of direct identifiers: 
+## Directe identificatiegegevens 
+**Directe identificatiegegevens** (ook wel **direct identificeerbare persoonsgegevens** genoemd) zijn persoonsgegevens die uniek zijn voor één persoon. Een direct identificatiegegeven op zichzelf is voldoende om een individuele onderzoeksdeelnemer direct te identificeren. Als een direct identificatiegegeven per ongeluk uitlekt, **is het risico groot dat de identiteit en privégegevens van een deelnemer openbaar worden**. Ga daarom voorzichtig om met directe identificatiegegevens. Blader door de onderstaande carrousel om voorbeelden van directe identificatiegegevens te bekijken:
+
 
 ::::{card-carousel} 4
 
-:::{card}   A photo that shows recognizable features 
+:::{card}   Een foto waarop herkenbare kenmerken te zien zijn 
 :img-bottom: graphics/photo_recognizable_features.png
 :::
-:::{card}  A video that shows recognizable features 
+:::{card}  Een video waarop herkenbare kenmerken te zien zijn 
 :img-bottom: graphics/Videos_recognizable_features.png
 :::
-:::{card}  Someone's full name 
+:::{card}  Iemands volledige naam 
 :img-bottom: graphics/Nametag_full_name.png
 :::
-:::{card}  Someone's social security number/ BSN 
+:::{card}  Iemands burgerservicenummer (BSN) 
 :img-bottom: graphics/BSN.png
 :::
-:::{card}  Someone's exact birth date  
+:::{card}  Iemands exacte geboortedatum  
 :img-bottom: graphics/Exact_birthdate.png
 :::
-:::{card}  Someone's exact addresses  
+:::{card}  Iemands exacte adres  
 :img-bottom: graphics/Exact_address.png
 :::
-:::{card}  A biomarker like a fingerprint 
+:::{card}  Een biometrisch kenmerk zoals een vingerafdruk 
 :img-bottom: graphics/fingerprint.png
 :::
-:::{card}  An email address (with someone's name) 
+:::{card}  Een e-mailadres (met iemands naam) 
 :img-bottom: graphics/email.png
 ::::
-<p style="font-size: x-small;"><em>"Directly identifiable personal data icons" by TU Delft Library - Education Support are licensed under <a href="https://creativecommons.org/licenses/by/4.0/"target="_blank">CC BY 4.0</a></em></p>
+<p style="font-size: x-small;"><em>"Pictogrammen voor direct identificeerbare persoonsgegevens" door TU Delft Library - Education Support vallen onder <a href="https://creativecommons.org/licenses/by/4.0/"target="_blank">CC BY 4.0</a></em></p>
 <br>
 
 
-## Indirect Identifiers
-**Indirect identifiers** (**indirectly identifiable personal information**) are data that could indirectly reveal a research participant's identity if combined with other available details. These additional details could be found either within the same dataset or separately, like on the web. Indirect identifiers can lead to reidentification in combination with other data. They are also referred to as **"quasi-identifiers”**. Like an indirect identifier, a quasi-identifier is a piece of data that standing alone won't identify a single person, but it could become identifying if other quasi-identifiers are available. Scroll across the carousel below to see examples of data that can act as indirect identifiers: 
+## Indirecte identificatiegegevens
+**Indirecte identificatiegegevens** (**indirect identificeerbare persoonsgegevens**) zijn gegevens die indirect de identiteit van een onderzoeksdeelnemer kunnen onthullen als ze worden gecombineerd met andere beschikbare details. Deze aanvullende details kunnen zowel binnen dezelfde dataset als afzonderlijk, bijvoorbeeld op het internet, worden gevonden. Indirecte identificatiegegevens kunnen in combinatie met andere gegevens leiden tot heridentificatie. Ze worden ook wel **"quasi-identificatiegegevens"** genoemd. Net als een indirect identificatiegegeven is een quasi-identificatiegegeven een gegeven dat op zichzelf geen enkele persoon identificeert, maar dat wel identificerend kan worden als er andere quasi-identificatiegegevens beschikbaar zijn. Blader door de onderstaande carrousel om voorbeelden te zien van gegevens die als indirecte identificatiegegevens kunnen fungeren:
+
 
 ::::{card-carousel} 4
 
-:::{card}  Height 
+:::{card}  Lengte 
 :img-bottom: graphics/Height.png
 :::
-:::{card}  Shoe size 
+:::{card}  Schoenmaat
 :img-bottom: graphics/Shoe_size.png
 :::
-:::{card}  Marital status 
+:::{card}  Burgerlijke staat 
 :img-bottom: graphics/Marriage_status.png
 :::
-:::{card}  Opinions about an experience
+:::{card}  Meningen over een ervaring
 :img-bottom: graphics/Opinions.png
 :::
-:::{card}  Age ranges 
+:::{card}  Leeftijdscategorieën 
 :img-bottom: graphics/Age_ranges.png 
 :::
-:::{card}  Name of the organisation or team a person works for 
+:::{card}  Naam van de organisatie of het team waarvoor iemand werkt
 :img-bottom: graphics/organisational_icon.png
 ::::
-<p style="font-size: x-small;"><em>"Indirectly identifiable personal data icons" by TU Delft Library - Education Support are licensed under <a href="https://creativecommons.org/licenses/by/4.0/"target="_blank">CC BY 4.0</a></em></p>
+<p style="font-size: x-small;"><em>"Pictogrammen voor indirect identificeerbare persoonsgegevens" door TU Delft Library - Education Support vallen onder <a href="https://creativecommons.org/licenses/by/4.0/"target="_blank">CC BY 4.0</a></em></p>
 <br>
 
-It may seem like a dataset that has information about ages or shoe sizes wouldn't carry much risk. However, **indirectly identifiable personal information can still be risky** because the data can still be linked back to a specific individual. For example, it could be possible to re-identify study participants if indirect identifiers were combined with other details such as gender, workplace, or location, especially in research studies involving small groups of participants. 
+Het lijkt misschien alsof een dataset met informatie over leeftijden of schoenmaten niet veel risico met zich meebrengt. **Toch kunnen indirect identificeerbare persoonsgegevens wel degelijk risico's inhouden**, omdat de gegevens alsnog aan een specifieke persoon kunnen worden gekoppeld. Zo kan het mogelijk zijn om deelnemers aan een onderzoek opnieuw te identificeren als indirecte identificatiegegevens worden gecombineerd met andere details, zoals geslacht, werkplek of locatie, vooral in onderzoeken met kleine groepen deelnemers.
 <br>
 
-## Grey Area: Indirect or Direct?  
+## Grijs gebied: Indirect of Direct?  
 
-In certain cases, the **context** will determine if data is directly versus indirectly identifiable. Let's look at two examples:  
+In bepaalde gevallen bepaalt de **context** of gegevens direct of indirect identificeerbaar zijn. Laten we twee voorbeelden bekijken:
 
-```{admonition} Example 1: Grey Area for direct vs. indirect identifiers 
+
+```{admonition} Voorbeeld 1: grijs gebied tussen directe en indirecte identificatiegegevens
 :class: tip
-Broad information about geolocations (e.g. participants’ temporary locations such as a city, neighbourhood, or campus) can act as indirect identifiers in combination with other data points. However, in some cases the coordinates pinpoint a research participant's home address or specifically track a person's regular movements. In such situations, the geolocation standing alone could potentially be enough to directly reidentify a participant, so the geolocation data would be considered directly identifiable personal information.
+Algemene informatie over geolocaties (bijvoorbeeld de tijdelijke verblijfplaatsen van deelnemers, zoals een stad, wijk of campus) kan in combinatie met andere gegevenspunten fungeren als indirecte identificatiegegevens. In sommige gevallen geven de coördinaten echter het thuisadres van een onderzoeksdeelnemer precies aan of volgen ze specifiek de vaste verplaatsingen van een persoon. In dergelijke situaties kan de geolocatie op zichzelf al voldoende zijn om een deelnemer direct te heridentificeren; de geolocatiegegevens gelden dan als direct identificeerbare persoonsgegevens.
 ```  
 
-```{admonition} Example 2: Grey Area for direct vs. indirect identifiers
+```{admonition} Voorbeeld 2: grijs gebied tussen directe en indirecte identificatiegegevens
 :class: tip
-General information about gender or height can act as indirectly identifiable personal information: it might trace back to an individual person when combined with other pieces of data such as age or workplace. If the sample size is small enough, sometimes these details become much more directly identifiable. Imagine: all the employees of a small company take a survey about their satisfaction with changes implemented by their manager. The survey also asks them to indicate their gender. There is only one male staff member, so in this context, gender standing alone makes it possible to pinpoint his survey responses.  
+Algemene informatie over geslacht of lengte kan fungeren als indirect identificeerbare persoonsgegevens: deze gegevens kunnen, in combinatie met andere gegevens zoals leeftijd of werkplek, worden herleid tot een specifieke persoon. Als de steekproefomvang klein genoeg is, worden deze details soms veel directer identificeerbaar. Stel je voor: alle medewerkers van een klein bedrijf vullen een enquête in over hun tevredenheid met veranderingen die door hun leidinggevende zijn doorgevoerd. In de enquête moeten ze ook hun geslacht aangeven. Er is maar één mannelijke medewerker, dus in deze context is het geslacht op zichzelf al genoeg om zijn antwoorden in de enquête te achterhalen.
 ```  
  
-```{admonition} Be aware!
+```{admonition} Let op!
 :class: warning
-Whether the data is directly or indirectly identifiable personal information, you must implement measures to protect people's personal information: **all personal data must be processed and stored with care**.    
+Let op!
+Of het nu om direct of indirect identificeerbare persoonsgegevens gaat, je moet maatregelen nemen om de persoonsgegevens van mensen te beschermen: **alle persoonsgegevens moeten zorgvuldig worden verwerkt en opgeslagen**.
+   
 ```
 <br>
 
-## Check your understanding 
+## Controleer of je het begrijpt
 
-Check your understanding of personal data and directly vs. indirectly identifiable personal information by completing practice exercises A and B. 
+Controleer of je het begrip 'persoonsgegevens' en het verschil tussen direct en indirect identificeerbare persoonsgegevens begrijpt door oefening A en B te maken.
 <br>
 
 ### Practice A:
