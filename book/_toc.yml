@@ -4,7 +4,7 @@ format: jb-book
 root: intro.md
 
 parts:
-  - caption: Contents
+  - caption: Inhoudsopgave
     chapters:
     - file: home.md
     - file: defining_personal_data.md
