@@ -1,83 +1,84 @@
-# Introduction
+# Inleiding
 
-## Welcome! 
+## Welkom! 
 
-As part of your bachelor's coursework, are you going to do assignments or conduct research using data from or about people?  If yes, you'll likely be working with **personal data in research**, and this mini-module is meant for you! This information will also be useful for your Bachelor's End Project or thesis project. These materials will teach you to work ethically with personal data. 
+Ga je in het kader van je bacheloropleiding opdrachten maken of onderzoek uitvoeren met gegevens van of over mensen? Zo ja, dan zul je tijdens je onderzoek waarschijnlijk met **persoonsgegevens** werken, en dan is deze minimodule precies wat je nodig hebt! Deze informatie is ook nuttig voor je afstudeerproject of scriptie. Met dit materiaal leer je op ethische wijze met persoonsgegevens om te gaan.
 
- 
 
 ## Learning Goals by Section  
+## Leerdoelen per deel
 
-By participating in this mini-module, we hope you will develop an awareness of key concepts related to personal data. We want you to develop an **ethical mindset** to design and conduct research in a responsible manner, prioritizing the safety of your study participants. We want you to internalize a series of **guiding questions** that ethical researchers ask themselves whenever they work with human research subjects. Specifically, the mini-module will target these learning goals:
+Met deze minimodule hopen we dat je je bewust wordt van belangrijke begrippen rond persoonsgegevens. We willen dat je een **ethische houding** ontwikkelt, zodat je onderzoek op een verantwoorde manier opzet en uitvoert en de veiligheid van je onderzoeksdeelnemers vooropstelt. Ook willen we dat je je een reeks **richtinggevende vragen** eigen maakt die ethische onderzoekers zichzelf stellen wanneer ze met menselijke proefpersonen werken.
+Concreet richt de minimodule zich op de volgende leerdoelen:
+
 
 <table style="border-collapse: collapse; width: 100%;">
   <tr style="background-color: #f2f2f2;">
-    <th style="border: 1px solid black;">Section</th>
-    <th style="border: 1px solid black;">Goals</th>
+    <th style="border: 1px solid black;">Deel</th>
+    <th style="border: 1px solid black;">Doelen</th>
   </tr>
 
   <tr style="background-color: #f9f9f9;">
-    <td style="border: 1px solid black; width: 25%;">Section I</td>
+    <td style="border: 1px solid black; width: 25%;">Deel I</td>
     <td style="border: 1px solid black;">
-      • Recognize personal data.<br>
-      • Identify directly and indirectly identifiable personal research data.
+      • Persoonsgegevens herkennen.<br>
+      • Direct en indirect identificeerbare persoonsgegevens in onderzoek herkennen.
     </td>
   </tr>
 
   <tr style="background-color: #f9f9f9;">
-    <td style="border: 1px solid black; width: 25%;">Section II</td>
+    <td style="border: 1px solid black; width: 25%;">Deel II</td>
     <td style="border: 1px solid black;">
-      • Become familiar with guiding questions that researchers ask themselves when preparing to work ethically with personal data.<br>
+      • Vertrouwd raken met de richtinggevende vragen die onderzoekers zichzelf stellen wanneer ze zich voorbereiden op het ethisch omgaan met persoonsgegevens.<br>
     </td>
   </tr>
 
   <tr style="background-color: #f9f9f9;">
-    <td style="border: 1px solid black; width: 25%;">Section III</td>
+    <td style="border: 1px solid black; width: 25%;">Deel III</td>
     <td style="border: 1px solid black;">
-      • Understand why all human research data must be handled carefully, both ethically and legally.<br>
-      • Understand risks that arise when working with human research participants and personal data.<br>
-      • Understand why certain types of personal data carry increased risk.
+      • Begrijpen waarom alle onderzoeksgegevens over mensen zorgvuldig moeten worden behandeld, zowel ethisch als juridisch.<br>
+      • Begrijpen welke risico's er ontstaan bij het werken met menselijke proefpersonen en persoonsgegevens.<br>
+      • Begrijpen waarom bepaalde soorten persoonsgegevens een verhoogd risico met zich meebrengen.
+
     </td>
   </tr>
 
   <tr style="background-color: #f9f9f9;">
-    <td style="border: 1px solid black; width: 25%;">Section IV</td>
+    <td style="border: 1px solid black; width: 25%;">Deel IV</td>
     <td style="border: 1px solid black;">
-      • Recognize how to prevent and mitigate risks related to collecting, processing, sharing, and storing personal data.
+      • Weten hoe je risico's bij het verzamelen, verwerken, delen en opslaan van persoonsgegevens voorkomt en beperkt.
     </td>
   </tr>
 
   <tr style="background-color: #f9f9f9;">
-    <td style="border: 1px solid black; width: 25%;">Section V</td>
+    <td style="border: 1px solid black; width: 25%;">Deel V</td>
     <td style="border: 1px solid black;">
-      • Be familiar with institutional policies and procedures for personal data.
+      • Bekend zijn met het beleid en de procedures van de instelling voor persoonsgegevens.
     </td>
   </tr>
 </table>
 <br>
 
-## Course Format 
+## Opzet van de cursus
 
-This mini-course is online and self-paced. It's "mini” because it will take you an hour to an hour and a half to go through the materials. The practice exercises and quizzes in each section are designed to help you check your understanding of key vocabulary and concepts. The mini-module has an open format, which means you can bookmark the URL in your browser and refer to the information as much as you like in the future.   
+Deze minicursus is online en kun je in je eigen tempo volgen. Het is een "mini"-cursus omdat het je een uur tot anderhalf uur kost om de leerstof door te nemen. De oefeningen en quizzen in elke sectie zijn bedoeld om je te helpen controleren of je de belangrijkste termen en concepten begrijpt. De minimodule heeft een open opzet, wat betekent dat je de URL in je browser kunt opslaan en de informatie in de toekomst zo vaak als je wilt kunt raadplegen.
+ 
+## Dankwoord
 
+Deze pilot is in samenwerking ontwikkeld door Narmin Rzayeva (trainingsteam Research Data & Software van de TU Delft), Paige Folsom (Data Literacy Project @ TU Delft Library Education Support) en de data stewards van de TU Delft, Janine Strandberg en Nicolas Dintzner. Dank aan Paula Martinez Lavanchy voor haar advies bij de ontwikkeling van dit lesmateriaal. Dank aan Thijs Slot, medewerker van de Human Research Ethics Committee (HREC) van de TU Delft, voor zijn hulp bij het afstemmen van het materiaal op het beleid en de richtlijnen van de HREC. Dank aan de collega’s van Library Education Support voor hun feedback en aan Reid Sczerba voor zijn ondersteuning bij het opzetten van dit Jupyter Book. Speciale dank gaat uit naar Karolien van Nunen, de docenten en onderwijsassistenten van het vak ‘Ethics & Safety’, en de coördinatoren van het afstudeerproject van de bacheloropleiding Technische Bestuurskunde voor hun samenwerking en feedback.  
+
+## Verantwoording van AI-gebruik 
+
+Bij het maken van deze minimodule hebben we AI gebruikt om:
+- te leren hoe we HTML-tags en CSS aan Markdown kunnen toevoegen om tekst te centreren, links zo in te stellen dat ze in nieuwe tabbladen openen, en de eigenschappen van tabellen aan te passen om ze leesbaarder te maken voor gebruikers.
+- syntaxfouten op te lossen wanneer Sphinx Design-commando’s niet werkten. 
+- te controleren of alle bronvermeldingen correct volgens APA (7e editie) waren weergegeven.
+
+Gebruikte AI-tool:
+- •	OpenAI. (2026). ChatGPT (gratis versie 1 maart 2026-16 april 2026)[Groot taalmodel]. <a href="https://chatgpt.com/" target="_blank">https://chatgpt.com</a>
  
 
-## Appreciations
-
-This pilot was developed in collaboration between Narmin Rzayeva (TU Delft Research Data & Software training team), Paige Folsom (Data Literacy Project @ TU Delft Library Education Support), and TU Delft data stewards Janine Strandberg and Nicolas Dintzner. Thank you to Paula Martinez Lavanchy for consulting on the development of these materials. Thank you Thijs Slot, officer of the TU Delft Human Research Ethics Committee, for helping to align the materials with the HREC's policies and guidelines. Thank you to Library Education Support colleagues for their feedback and to Reid Sczerba for support building this Jupyter book. Special thanks to Karolien van Nunen, the instructors and TA's of Ethics & Safety, and the coordinators of the Bachelor's End Project in the BSc of Technology, Policy and Management for their partnership and feedback.  
-
-## Disclosure of AI Use 
-
-While creating this mini-module, we used AI for: 
-- learning about how to add HTML tags and CSS to Markdown in order to center text, configure links to open in new tabs, and adjust the properties of tables to make them more readable to users.
-- troubleshooting syntax errors when Sphinx design commands were not working. 
-- to verify that all references were properly cited in APA 7th Edition. 
-
-AI tool used: 
-- OpenAI. (2026). ChatGPT (free version 1 March 2026-16 April 2026)[Large language model]. <a href="https://chatgpt.com/" target="_blank">https://chatgpt.com</a>
- 
-
-## How to Cite This Resource 
-> `Folsom, P., Ryazeva, N.` (`2025`) _`BSc Research Ethics for Personal Data`_. `TU Delft Library.`  `<https://tu-delft-library.github.io/BSc_Research_Ethics_for_Personal_Data/main/intro.html>`. Source files at `<https://github.com/tu-delft-library/BSc_Research_Ethics_for_Personal_Data>`. CC BY 4.0.
+## Zo citeer je deze bron 
+> `Folsom, P., Ryazeva, N.` (`2025`) _`BSc Research Ethics for Personal Data`_. `TU Delft Library.`  `<https://tu-delft-library.github.io/BSc_Research_Ethics_for_Personal_Data/main/intro.html>`. Bronbestanden op `<https://github.com/tu-delft-library/BSc_Research_Ethics_for_Personal_Data>`. CC BY 4.0.
 
    
