@@ -1,35 +1,35 @@
-# II. Ethical Questions
+# II. Ethische vraagstukken
 
 
-## Pre-planning with Ethical Questions 
+## Vooraf plannen met ethische vragen
 
-As a researcher, it is your legal and ethical imperative to protect the personal data of the people participating in your study. Thus, when you design your study, you need to get very clear about exactly what type(s) of personal data will be involved. During the planning phase you need to ask yourself the following questions: 
+Als onderzoeker is het je wettelijke en ethische plicht om de persoonsgegevens van de deelnemers aan je onderzoek te beschermen. Daarom moet je bij het opzetten van je onderzoek heel duidelijk voor ogen hebben om welke soort(en) persoonsgegevens het precies gaat. Tijdens de planningsfase moet je jezelf de volgende vragen stellen:
 <br>
 
-:::{card} Question #1
+:::{card} Vraag #1
 :class-card: text-center
-What's my **research question** or **goal**?
+Wat is mijn **onderzoeksvraag** of **-doel**?
 :::
 
-:::{card} Question #2
+:::{card} Vraag #2
 :class-card: text-center
-Which data do I **need to collect** to answer my **research question**?
+Welke gegevens **moet ik verzamelen** om mijn **onderzoeksvraag** te beantwoorden?
 :::
 
-:::{card} Question #3
+:::{card} Vraag #3
 :class-card: text-center
-Are any of the data that I plan to collect **personal data** (i.e. can be linked to a specific person)? If yes, is each type of personal data **absolutely necessary** to answer **my research question**? 
+Zijn sommige van de gegevens die ik wil verzamelen **persoonsgegevens** (d.w.z. gegevens die aan een specifieke persoon kunnen worden gekoppeld)? Zo ja, is elk type persoonsgegeven **absoluut noodzakelijk** om **mijn onderzoeksvraag** te beantwoorden?
 :::
 
-:::{card} Question #4
+:::{card} Vraag #4
 :class-card: text-center
-Are the personal data <u>**directly**</u> or <u>**indirectly identifiable**</u>?  
+Zijn de persoonsgegevens <u>**direct**</u> of <u>**indirect identificeerbaar**</u>?
 :::
 
 
 ## Scenario: Video 
 
-This video gives an example of a researcher who is delving into the ethical questions as she plans and designs a study. 
+Deze video geeft een voorbeeld van een onderzoeker die zich verdiept in deze ethische vraagstukken terwijl ze een onderzoek plant en opzet.
 
 <iframe
 width="560"   
@@ -42,50 +42,50 @@ allowfullscreen
 
 <br>
 
-:::{dropdown} Click this box to read the full script for Part I:
-**Part I:**   
+:::{dropdown} Klik op dit vakje om het volledige script voor deel I te lezen:
+**Deel I:**   
 
-In this video, we will see a scenario of a researcher who will use ethical questions to guide the design of a study that involves personal data.  
+In deze video zien we een scenario waarin een onderzoeker ethische vraagstukken als leidraad gebruikt bij het opzetten van een onderzoek waarbij persoonsgegevens betrokken zijn.
 
-This is Paula. She is designing a research project, and as an ethical researcher, she wants to prioritize the safety and privacy of her human research participants. Her goal is to conduct research ethically, or in a decent way, by protecting the privacy, safety, and wellbeing of her research participants.   
+Dit is Paula. Ze is bezig met het ontwerpen van een onderzoeksproject en als ethisch verantwoorde onderzoeker wil ze de veiligheid en privacy van haar onderzoeksdeelnemers vooropstellen. Haar doel is om op ethische wijze, oftewel op een fatsoenlijke manier, onderzoek te doen door de privacy, veiligheid en het welzijn van haar onderzoeksdeelnemers te beschermen.
 
-Therefore, starting in the planning phase of her study, Paula must ask herself a series of questions related to personal data.   
+Daarom moet Paula zich al vanaf de planningsfase van haar onderzoek een reeks vragen over persoonsgegevens stellen.
 
-**What is the research question and/or goal?**  
+**Wat is de onderzoeksvraag en/of het doel?**
 
-Paula wants to know how well students in different academic programs can attend lectures based on the scheduled lecture time slots and locations. She plans to investigate whether there are barriers that hinder students from participating in this important aspect of learning during their academic experience. She wants to investigate if there are differences between academic programs, so she intends to collect opinions from students enrolled in four academic programs.   
+Paula wil weten in hoeverre studenten van verschillende opleidingen colleges kunnen bijwonen, gezien de geplande collegetijden en -locaties. Ze wil onderzoeken of er belemmeringen zijn die studenten ervan weerhouden deel te nemen aan dit belangrijke onderdeel van het leerproces tijdens hun studie. Ook wil ze weten of er verschillen zijn tussen opleidingen, en daarom is ze van plan de meningen te verzamelen van studenten van vier opleidingen.
 
-**What data is necessary to answer the research question?**   
+**Welke gegevens zijn nodig om de onderzoeksvraag te beantwoorden?**   
 
-Paula will ask students to respond to a digital questionnaire. She determines that she will need to collect five data points to meet her research goals. Her digital questionnaire will ask students about:    
+Paula laat studenten een digitale vragenlijst invullen. Ze stelt vast dat ze vijf gegevenspunten moet verzamelen om haar onderzoeksdoelen te bereiken. In haar digitale vragenlijst zal ze studenten vragen naar:
 
-- Their academic programme  
+- Hun opleiding     
 
-- Their year of study  
+- Hun studiejaar    
 
-- Their level of satisfaction with the accessibility of schedules (as measured on a five-point scale).   
+- Hun tevredenheid over de toegankelijkheid van lesroosters (gemeten op een vijfpuntsschaal).  
 
-- Whether they have requested schedule adjustments. If so, the reason for these schedule adjustments and whether their requests were fulfilled.   
+- Of ze aanpassingen aan het rooster hebben aangevraagd. Zo ja, de reden voor deze aanpassingen en of aan hun verzoeken is voldaan.     
 
-- Any other existing barriers, in the student's opinion.    
+- Eventuele andere belemmeringen, naar de mening van de student.    
 
-Now that she's clear on what data is needed, Paula needs to ask herself several follow-up questions:   
+Nu ze duidelijk voor ogen heeft welke gegevens nodig zijn, moet Paula zichzelf een aantal vervolgvragen stellen:
 
-**Will my project involve personal data? If yes, are the personal data absolutely necessary to answer my research question?**   
+**Zullen er in mijn project persoonsgegevens worden verwerkt? Zo ja, zijn die persoonsgegevens absoluut noodzakelijk om mijn onderzoeksvraag te beantwoorden?**   
 
-**Will I be collecting directly or indirectly identifiable personal information?**  
+**Ga ik direct of indirect identificeerbare persoonsgegevens verzamelen?**  
 
-Indeed, Paula plans to collect personal data from her study participants. While she is mapping out her project, Paula also asks herself if she should also collect the names and student ID numbers of the students. But she determines that names and ID numbers are not essential to answer her research question or to organise her project. Paula decides that her questionnaire will not ask students about these personally identifiable details.  
+Paula is inderdaad van plan om persoonsgegevens van haar onderzoeksdeelnemers te verzamelen. Terwijl ze haar project in kaart brengt, vraagt Paula zich ook af of ze de namen en studentnummers van de studenten moet verzamelen. Maar ze komt tot de conclusie dat namen en studentnummers niet essentieel zijn om haar onderzoeksvraag te beantwoorden of om haar project te organiseren. Paula besluit dat ze in haar vragenlijst niet naar deze identificerende gegevens vraagt.
 
-Paula knows that the information about academic programme, year of study, and reasons for scheduling adjustments are personal data because these details can be traced back to individual respondents. Paula determines that these are examples of indirectly identifiable personal data: a student's academic program or year would not be enough to reidentify that student, but re-identification might be possible in combination with the reasons for scheduling changes.  
+Paula weet dat de informatie over de opleiding, het studiejaar en de redenen voor roosteraanpassingen persoonsgegevens zijn, omdat deze gegevens kunnen worden herleid tot individuele respondenten. Paula concludeert dat dit voorbeelden zijn van indirect identificeerbare persoonsgegevens: de opleiding of het studiejaar van een student is op zichzelf niet genoeg om die student opnieuw te identificeren, maar in combinatie met de redenen voor roosterwijzigingen is heridentificatie misschien wel mogelijk.
 
-So before she starts collecting any data, Paula will need to carefully assess elements of potential risk in her project and identify ways to minimize or prevent them.  
+Voordat ze gegevens gaat verzamelen, moet Paula dus de mogelijke risico’s in haar project zorgvuldig beoordelen en manieren vinden om die te beperken of te voorkomen.
 
-This way she can prioritize the safety and privacy of her participants. 
+Op deze manier kan zij de veiligheid en privacy van haar deelnemers vooropstellen.
 :::
 
-## Section II: Conclusion
+## Deel II: Conclusie
 
-To summarize, it is important that you ask these guiding questions before collecting any data from people. In the next sections we will revisit Paula's scenario to see how she prepares to conduct her project ethically. We will look at additional guiding questions that researchers use to assess for and then prevent risk. 
+Kortom: het is belangrijk dat je jezelf deze richtinggevende vragen stelt voordat je gegevens van mensen verzamelt. In de volgende delen komen we terug op het scenario van Paula en zien we hoe zij zich voorbereidt om haar project op ethische wijze uit te voeren. We bekijken ook andere richtinggevende vragen waarmee onderzoekers risico’s inschatten en vervolgens voorkomen.
 <br>
 
