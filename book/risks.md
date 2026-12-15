@@ -1,164 +1,160 @@
-# III. Pre-evaluating Risks  
+# III. III.	Risico’s vooraf beoordelen    
 
-## Pre-evaluate Your Project for Potential Risks  
+## Beoordeel je project vooraf op mogelijke risico’s  
 
-In this section, we'll look at examples of risks involving personal data that can arise during research. Beyond the legal guidelines established by the GDPR, you as a researcher have an **ethical responsibility** to handle personal data with care. This means carefully **pre-assessing** each aspect of your study during the preparation phase to **evaluate potential risks** that could arise. In this phase of planning, you need to ask yourself: 
+In dit deel bekijken we voorbeelden van risico’s rond persoonsgegevens die tijdens onderzoek kunnen ontstaan. Naast de wettelijke richtlijnen die in de AVG zijn vastgelegd, heb je als onderzoeker ook een **ethische verantwoordelijkheid** om zorgvuldig met persoonsgegevens om te gaan. Je moet dus tijdens de voorbereidingsfase elk aspect van je onderzoek **vooraf zorgvuldig beoordelen** om **mogelijke risico’s in kaart te brengen**. In deze planningsfase moet je jezelf de volgende vraag stellen:
 
 :::{card} 
 :class-card: text-center
-In what way(s) could my planned methods of **data collection, data storage, processing, or sharing cause harm** to the people involved in my study? 
+Op welke manier(en) zouden mijn geplande methoden voor **het verzamelen, opslaan, verwerken of delen van gegevens schade kunnen toebrengen** aan de mensen die bij mijn onderzoek betrokken zijn?
 :::
 
-To give you ideas about how to evaluate risk, we will first look at two specific types of high-risk personal data. Then, we will introduce a variety of more general and common risks that can arise during and after research projects.  
-
+Om je op weg te helpen bij het beoordelen van risico’s, bekijken we eerst twee specifieke soorten persoonsgegevens met een hoog risico. Daarna bespreken we een aantal meer algemene en veelvoorkomende risico’s die zich tijdens en na onderzoeksprojecten kunnen voordoen.
  
 
-## High Risk Personal Data 
+## Persoonsgegevens met een hoog risico 
 
-Some research projects work with personal data that are extra sensitive and therefore carry more risk. Two categories of personal data in particular demand increased care and protection both legally and ethically: <u>**special categories**</u> & <u>**vulnerable subjects**</u>. Let's examine both.  
-
+Sommige onderzoeksprojecten werken met persoonsgegevens die extra gevoelig zijn en daardoor meer risico met zich meebrengen. Met name twee categorieën persoonsgegevens vereisen extra zorg en bescherming, zowel juridisch als ethisch: <u>**bijzondere categorieën**</u> en <u>**kwetsbare proefpersonen**</u>. We bekijken ze allebei.
  
 
-### <u>SPECIAL CATEGORIES</u>   
-**Special categories** of personal data flag **increased risk** because the information could **endanger participants** if disclosed in certain contexts. Special categories require **careful ethical considerations** because a breach could put participants in **physical danger, lead to social discrimination, result in persecution, or cause harm to their reputation**.  Therefore, these pieces of information require a higher degree of caution and protection than other types of personal data (even if the data is indirectly identifiable). The following types of information fall under special categories of personal data, with examples of what can happen if this sensitive data is leaked.  
+### <u>BIJZONDERE CATEGORIEËN</u>   
+**Bijzondere categorieën** persoonsgegevens duiden op een **verhoogd risico**, omdat de informatie **deelnemers in gevaar kan brengen** als deze in bepaalde contexten openbaar wordt. Bijzondere categorieën vereisen zorgvuldige ethische afwegingen, omdat een datalek deelnemers in **fysiek gevaar** kan brengen, **tot sociale discriminatie kan leiden, vervolging tot gevolg kan hebben of hun reputatie kan schaden**. Daarom vereisen deze gegevens een hogere mate van voorzichtigheid en bescherming dan andere soorten persoonsgegevens (zelfs als de gegevens indirect identificeerbaar zijn). De volgende soorten informatie vallen onder de bijzondere categorieën persoonsgegevens, met voorbeelden van wat er kan gebeuren als deze gevoelige gegevens uitlekken.
 
-1. **Racial or ethnic origin**: The policies of a government target and segregate members of a certain ethnic group. If a participant's ethnicity were leaked, it could lead to their persecution.  
+1.	**Raciale of etnische afkomst**: Een overheid voert beleid dat zich richt tegen leden van een bepaalde etnische groep en hen apart zet. Als de etnische afkomst van een deelnemer uitlekt, kan dit leiden tot vervolging van die persoon. 
 
-2. **Political views**: Dissidents (or their families) who are participating in your research and living under an authoritarian political regime could be imprisoned or punished for their ideas if their views were inadvertently made public.  
+2.	**Politieke opvattingen**: Dissidenten (of hun families) die aan je onderzoek deelnemen en onder een autoritair politiek regime leven, kunnen worden gevangengezet of gestraft vanwege hun ideeën als hun opvattingen onbedoeld openbaar worden.
 
-3. **Religion or philosophy of life**: Information about a participant’s religious beliefs could put that person at risk of danger if leaked in a social or political climate that is hostile to those beliefs. 
+3.	**Religie of levensbeschouwing**: Informatie over de religieuze overtuigingen van een deelnemer kan die persoon in gevaar brengen als deze uitlekt in een sociaal of politiek klimaat dat vijandig staat tegenover die overtuigingen.
 
-4. **Membership in a trade union**: Participating (or not participating) in a trade union can lead members (or non-members) to be shunned by fellow workers and managers. If a participant's union status were leaked, they could be discriminated against in the workplace.  
+4.	**Lidmaatschap van een vakbond**: Wel (of juist geen) lid zijn van een vakbond kan ertoe leiden dat leden (of niet-leden) door collega’s en leidinggevenden worden gemeden. Als de vakbondsstatus van een deelnemer uitlekt, kan hij of zij op de werkplek worden gediscrimineerd.
 
-5. **Sexual preferences**: Historically and now, individuals have become targets of persecution based on their sexual orientation. Data about a participant's sexual preferences must therefore be carefully protected.   
+5.	**Seksuele voorkeuren**: Zowel in het verleden als nu zijn mensen het doelwit geworden van vervolging op basis van hun seksuele geaardheid. Gegevens over de seksuele voorkeuren van een deelnemer moeten daarom zorgvuldig worden beschermd.
 
-6. **Health status**: Patients with drug resistant viruses could be avoided by others and become the targets of discrimination if their health data were leaked. In addition, health insurance companies might refuse coverage for specific patients, based on leaked data. 
+6.	**Gezondheidstoestand**: Patiënten met medicijnresistente virussen zouden door anderen kunnen worden gemeden en het doelwit van discriminatie kunnen worden als hun gezondheidsgegevens uitlekken. Bovendien zouden zorgverzekeraars op basis van uitgelekte gegevens dekking voor bepaalde patiënten kunnen weigeren.
 
-7. **Genetic information**: People with a predisposition to an adult-onset genetic disorder could be excluded from future job promotions if their genetic data were exposed publicly.  
+7.	**Genetische informatie**: Mensen met aanleg voor een genetische aandoening die zich pas op volwassen leeftijd openbaart, kunnen worden uitgesloten van toekomstige bevorderingen als hun genetische gegevens openbaar worden.
+
+### <u>KWETSBARE PROEFPERSONEN</u>   
+
+**Kwetsbare proefpersonen** worden gedefinieerd als **mensen die niet in vrijheid toestemming kunnen geven voor deelname** aan een onderzoek of die hun eigen belangen niet volledig kunnen behartigen, bijvoorbeeld vanwege een **machtsongelijkheid, afhankelijkheid, leeftijd of gezondheidstoestand**. Tot kwetsbare proefpersonen behoren zowel mensen die niet bekwaam zijn om toestemming te geven, als groepen die zeer **nadelige gevolgen** zouden kunnen ondervinden als hun persoonsgegevens uitlekken. Hier volgen twee voorbeelden van kwetsbare proefpersonen:
 
 
-### <u>VULNERABLE SUBJECTS</u>   
-
-**Vulnerable subjects** are defined as **people who cannot freely give their consent to participate** in a study or who cannot fully protect their own interests, for example due to a **power imbalance, dependency, age, or health conditions**. Vulnerable subjects include people who are not competent to give their consent, as well as groups that could face very **adverse consequences** if their personal data were leaked. Here are two examples of vulnerable subjects:  
-
-
-```{admonition} Vulnerable Subjects: Minors
+```{admonition} Kwetsbare proefpersonen: minderjarigen
 :class: tip
-A 19-year-old BSc student wants to interview a group of 14-year-olds about their use of resources in the public library system. However, a 14-year-old is **not legally able to consent** to participate in a study. Also, they might feel **pressured or coerced** to take part in an interview with an older university student. 
+ Een 19-jarige bachelorstudent wil een groep 14-jarigen interviewen over hoe ze de voorzieningen van de openbare bibliotheek gebruiken. Een 14-jarige **mag wettelijk gezien echter nog geen toestemming geven** voor deelname aan een onderzoek. Ook kunnen ze zich **onder druk gezet of gedwongen** voelen om mee te doen aan een interview met een oudere universiteitsstudent.
 ```  
 
- ```{admonition} Vulnerable Subjects: Health-related consent limitations
+ ```{admonition} Kwetsbare proefpersonen: beperkingen bij toestemming vanwege gezondheidstoestand
 :class: tip
-An 85-year-old woman in the early stages of dementia is asked to participate in an experiment that involves wearing virtual reality goggles. Although the researcher gives the elderly woman a paper copy of the consent materials, she still **doesn't fully understand what she is agreeing to**. This means she may not be able to give fully informed consent. 
+ Een 85-jarige vrouw in een vroeg stadium van dementie wordt gevraagd deel te nemen aan een experiment waarbij ze een virtualrealitybril moet dragen. Hoewel de onderzoeker de oudere vrouw een papieren exemplaar van de toestemmingsdocumenten geeft, **begrijpt ze toch niet helemaal waar ze mee instemt**. Ze kan dus mogelijk geen volledig geïnformeerde toestemming geven.
 ```  
 <br> 
 
-Other groups that fall under the designation of vulnerable subjects include people with **mental disorders, asylum seekers**, and people with **disabilities**.  
+Andere groepen die onder de noemer ‘kwetsbare proefpersonen’ vallen, zijn onder meer mensen met **psychische stoornissen, asielzoekers** en mensen met een **handicap**.
 
-Similar to special categories, data from vulnerable subjects require special protection and ethical consideration. As a researcher, you must be aware of power dynamics between yourself and the participants of your study. You must be able to justify why collecting data from vulnerable subjects is absolutely necessary to answer your specific research question(s). 
+Net als bij bijzondere categorieën vereisen gegevens van kwetsbare proefpersonen speciale bescherming en ethische afwegingen. Als onderzoeker moet je je bewust zijn van de machtsverhoudingen tussen jezelf en de deelnemers aan je onderzoek. Je moet kunnen onderbouwen waarom het verzamelen van gegevens van kwetsbare proefpersonen absoluut noodzakelijk is om je specifieke onderzoeksvraag (of -vragen) te beantwoorden.
 
-```{admonition} Be aware!
+```{admonition} Let op!
 :class: warning
- Personal data that falls under **special categories** or **vulnerable subjects** should be collected, handled and stored with **extreme caution!** Both types of high-risk personal data require more stringent ethical review. 
+ Persoonsgegevens die onder bijzondere categorieën of kwetsbare proefpersonen vallen, moeten met uiterste voorzichtigheid worden verzameld, verwerkt en opgeslagen! Beide soorten risicovolle persoonsgegevens vereisen een strengere ethische toetsing.
 ```
 <br>
 
-## Evaluating Potential Risks  
+## Mogelijke risico’s beoordelen  
 
-Now we'll look at examples of risks that can apply more generally during and after research.  
+Nu bekijken we voorbeelden van meer algemene risico’s die zich tijdens en na het onderzoek kunnen voordoen.
 
-
-### Risk of Physical and/or Psychological Harm:   
-Participants can be harmed physically or psychologically due to experimental set-up or conditions. Scroll across the carousel below to see different scenarios: 
-
+### Risico op fysieke en/of psychische schade:   
+Deelnemers kunnen fysieke of psychische schade oplopen door de opzet of de omstandigheden van het experiment. Blader door de onderstaande carrousel om verschillende scenario’s te bekijken:
 ::::{card-carousel} 2
 
-:::{card}   
-**Interview questions** can cause respondents **undue stress**. For example, it may seem innocent to ask people what they eat for breakfast, but what if some of your participants are survivors of an eating disorder?
+:::{card}  
+**Interviewvragen** kunnen bij respondenten **onnodige stress** veroorzaken. Het lijkt bijvoorbeeld onschuldig om mensen te vragen wat ze als ontbijt eten, maar wat als sommige van je deelnemers een eetstoornis hebben gehad? 
 :::
 :::{card} 
-Experimental conditions can be **unsafe** for participants with **pre-existing medical conditions**. For example, a patient with a history of seizures may be at risk in a study that involves flashing lights. 
+Experimentele omstandigheden kunnen **onveilig** zijn voor deelnemers met **reeds bestaande medische aandoeningen**. Zo kan een patiënt met een voorgeschiedenis van epileptische aanvallen risico lopen in een onderzoek waarbij knipperende lichten worden gebruikt.
 :::
 :::{card}  
-**Experimental conditions can feel unsafe** for participants. For example, a researcher organises a focus group about workplace climate and mixes supervisors and their employees: it's unlikely that this feels like a safe environment for employees to speak freely (and in this context the employees would be vulnerable subjects).  
+**Experimentele omstandigheden kunnen** voor deelnemers **onveilig aanvoelen**. Een onderzoeker organiseert bijvoorbeeld een focusgroep over het werkklimaat en brengt leidinggevenden en hun medewerkers bij elkaar: het is onwaarschijnlijk dat dit voor medewerkers aanvoelt als een veilige omgeving om vrijuit te spreken (en in deze context zijn de medewerkers kwetsbare proefpersonen zijn).
 :::
 :::{card}   
-There's **no “opt out” protocol**. Or, the experiment is structured in a way that participants don't really feel like they have the right to withdraw. 
+Er is **geen ‘opt-out’-protocol**. Of het experiment is zo opgezet dat deelnemers niet echt het gevoel hebben dat ze het recht hebben om zich terug te trekken. 
 :::
 :::{card} 
-Interview questions can **trigger past trauma**: For example, a group of students is researching the perceptions of employees and students on the existing security measures at a TU Delft faculty. If an employee or a student has encountered a security issue in the past (such as aggression or theft), questioning their perceptions on security measures might **trigger emotional distress** or **bring up difficult memories** of this negative experience. 
+Interviewvragen kunnen **trauma’s uit het verleden oproepen**: een groep studenten onderzoekt bijvoorbeeld hoe medewerkers en studenten de bestaande veiligheidsmaatregelen op een faculteit van de TU Delft ervaren. Als een medewerker of student in het verleden te maken heeft gehad met een veiligheidsincident (zoals agressie of diefstal), kunnen vragen over hoe ze de veiligheidsmaatregelen ervaren **emotionele stress veroorzaken** of **moeilijke herinneringen** aan deze negatieve ervaring **oproepen**.
 :::
 ::::
 
  
 
-### Risk of Data Breaches:   
+### Risico op datalekken:   
 
-A **data breach** occurs when stored personal information is leaked, stolen, or shared with people who are not authorized to view those details and may (mis)use the data for their own goals and benefits. This goes against the promise that you made to participants to keep their personal data safe and to use the data only for specific research purposes. Here are some examples of how data breaches can happen.  
+Er is sprake van een **datalek** wanneer opgeslagen persoonsgegevens uitlekken, worden gestolen of worden gedeeld met personen die niet bevoegd zijn om deze gegevens in te zien en die de gegevens mogelijk (mis)gebruiken voor hun eigen doeleinden en voordeel. Dit is in strijd met de belofte die je aan deelnemers hebt gedaan om hun persoonsgegevens veilig te bewaren en de gegevens uitsluitend voor specifieke onderzoeksdoeleinden te gebruiken. Hieronder volgen enkele voorbeelden van hoe datalekken kunnen ontstaan.
 
-Data breaches can occur due to **improper storage**:   
+Datalekken kunnen ontstaan door **onjuiste opslag**:  
 ::::{grid} 2
 :::{grid-item-card}  
-Personal data was saved on the researcher's pen drive, and the pen drive got lost.    
+Persoonsgegevens waren opgeslagen op de USB-stick van de onderzoeker en de USB-stick raakte zoek.    
 :::
 :::{grid-item-card} 
-Personal data was stored on a researcher's computer desktop, and the computer got stolen. 
+Persoonsgegevens werden opgeslagen op het bureaublad van de computer van een onderzoeker, en de computer werd gestolen. 
 :::
 ::::     
 <br>
 
-Data breaches can occur due to **improper sharing practices**:   
+Datalekken kunnen ontstaan doordat gegevens **onzorgvuldig worden gedeeld**:
 ::::{grid} 3
 :::{grid-item-card}  
-A file containing personal data was shared more widely than intended when the researcher accidentally shared it through (a mass) email.   
+Een bestand met persoonsgegevens werd op grotere schaal verspreid dan de bedoeling was, toen de onderzoeker het per ongeluk via een (massale) e-mail verstuurde.   
 :::
 :::{grid-item-card} 
-The data for a Bachelor's end project was shared with all of the students in the course instead of the small group of students working on the project.
+De gegevens voor een bachelorafstudeerproject werden gedeeld met alle studenten van het vak in plaats van met de kleine groep studenten die aan het project werkte.
 :::
 :::{grid-item-card} 
-A researcher intended to share an anonymised dataset but accidentally shared the original/raw version with identifiable details.
+Een onderzoeker was van plan een geanonimiseerde dataset te delen, maar heeft per ongeluk de originele/ruwe versie met identificeerbare gegevens verspreid.
 :::
 ::::   
 <br>
 
-### Risk of Re-identification of Study Participants: 
+### Risico op heridentificatie van deelnemers aan het onderzoek:
 
-You must check beforehand if the design of your research project could lead to re-identification through quasi-identifiers. If there's a chance that the collected data can be linked back to a person, you will need to take steps to protect the data. Here are two examples:  
+Je moet vooraf controleren of de opzet van je onderzoeksproject kan leiden tot heridentificatie via quasi-identificatiegegevens. Als de kans bestaat dat de verzamelde gegevens aan een persoon kunnen worden gekoppeld, moet je maatregelen nemen om de gegevens te beschermen. Hier volgen twee voorbeelden:  
 <br>
 
- ```{admonition} Re-identification: Example #1
+ ```{admonition} Heridentificatie: voorbeeld #1
 :class: tip
-Study participants are re-identified by combining indirect identifiers in a study focusing on staff experiences with remote work arrangements at the university. The dataset does not include names or employee numbers, but it does contain age range, department, job role, and whether the respondent has requested workplace accommodations in the past year. In a small department, there is only one staff member aged 55–60 who recently requested accommodations. This combination of characteristics makes it possible to re-identify that individual. If their responses can be traced back to them, this is an **invasion of their privacy**. Also, the staff member may have divulged very personal details, and if these details are leaked it might **change how people see or treat them**.  
+Onderzoeksdeelnemers worden opnieuw geïdentificeerd door indirecte identificatiegegevens te combineren in een onderzoek naar de ervaringen van medewerkers met thuiswerkregelingen aan de universiteit. De dataset bevat geen namen of personeelsnummers, maar wel de leeftijdscategorie, afdeling, functie en of de respondent het afgelopen jaar om aanpassingen op de werkplek heeft gevraagd. Op een kleine afdeling is er maar één medewerker in de leeftijdscategorie 55–60 jaar die onlangs om aanpassingen heeft gevraagd. Door deze combinatie van kenmerken kan die persoon opnieuw worden geïdentificeerd. Als de antwoorden tot deze medewerker te herleiden zijn, is dat een **inbreuk op diens privacy**. Bovendien heeft de medewerker misschien heel persoonlijke dingen verteld, en als die uitlekken, kan dat **invloed hebben op hoe anderen hem of haar zien of behandelen**.
 ```  
 
- ```{admonition} Re-identification: Example #2
+ ```{admonition} Heridentificatie: voorbeeld #2
 :class: tip
-When **sample sizes are small**, it can be easier through the process of elimination to re-identify people based on indirect identifiers that apply to very few participants. For example, in a study examining potential associations between hair color and susceptibility to certain skin diseases, a researcher collects data on the hair color of a small group of study participants along with other indirectly identifiable personal data; there are only two red-headed people among all the participants. Through the process of elimination and in combination with other indirectly identifying details, it's possible to link specific responses back to the two participants with red hair. This **threatens to expose the health information** of the two red-headed participants, which is an ethical issue: a researcher's **top priority** should be to **maintain the privacy of all participants** and **protect their personal data**.
+Bij kleine steekproeven kan het via uitsluiting makkelijker zijn om mensen opnieuw te identificeren op basis van indirecte identificatiegegevens die maar op heel weinig deelnemers van toepassing zijn.
+Bijvoorbeeld: in een onderzoek naar mogelijke verbanden tussen haarkleur en vatbaarheid voor bepaalde huidaandoeningen verzamelt een onderzoeker gegevens over de haarkleur van een kleine groep deelnemers, samen met andere indirect identificeerbare persoonsgegevens; er zijn maar twee roodharigen onder alle deelnemers. Via uitsluiting en in combinatie met andere indirect identificeerbare details is het mogelijk om specifieke antwoorden te koppelen aan de twee deelnemers met rood haar. Dit **dreigt de gezondheidsinformatie** van de twee roodharige deelnemers **bloot te leggen**, wat een ethisch probleem vormt: de **hoogste prioriteit** van een onderzoeker moet zijn om **de privacy van alle deelnemers te waarborgen** en **hun persoonsgegevens te beschermen**.
 ```  
 <br>
  
-### Risks Using Generative AI: 
+### Risico’s bij het gebruik van generatieve AI: 
 
-“Feeding” *any* type of personal data into large language models (LLMs) like Chat GPT raises **serious privacy concerns** and could lead to a data breach. 
+Het “voeden” van grote taalmodellen (LLM’s) zoals ChatGPT met *welke* vorm van persoonsgegevens dan ook roept **ernstige bezorgdheid op over de privacy** en kan leiden tot een datalek.
 
- ```{admonition} Example: Risks of Generative AI 
+ ```{admonition} Voorbeeld: risico’s van generatieve AI 
 :class: tip
-A researcher uses Generative AI to analyse the data collected for a study on commuting patterns in the Netherlands. The data includes personal data about how often, how far, and by what means participants travel to their places of work. The researcher thinks it's no big deal to ask ChatGPT for help analysing the dataset.  The researcher thinks it's fine to upload this personal data because it doesn't trace directly back to individual participants (it's not like the researcher is uploading people's BSN numbers to the internet). The researcher uses a free ChatGPT account and doesn't verify whether the data will be retained by the AI model. 
+Een onderzoeker gebruikt generatieve AI om de gegevens te analyseren die zijn verzameld voor een onderzoek naar woon-werkverkeer in Nederland. De gegevens bevatten persoonsgegevens over hoe vaak, hoe ver en met welk vervoermiddel deelnemers naar hun werk reizen. De onderzoeker vindt het geen probleem om ChatGPT om hulp te vragen bij het analyseren van de dataset. De onderzoeker denkt dat het prima is om deze persoonsgegevens te uploaden, omdat ze niet direct tot individuele deelnemers te herleiden zijn (het is niet alsof de onderzoeker de BSN-nummers van mensen op het internet zet). De onderzoeker gebruikt een gratis ChatGPT-account en controleert niet of de gegevens door het AI-model worden bewaard.
 ```  
 <br>
 
-In this example, the researcher breaks the promise made to participants to keep their data private and secure. Depending on the type of ChatGPT account, the information entered can be retained for a number of days and accessed by the people managing the AI system. They do not have authorization to view the personal details of research subjects, and this would be a data breach. It's also possible that information entered into AI platforms like ChatGPT will be re-used for training data. In other words, the data will be used by the company to train future models. This goes against the promise that the researcher made to use participants' personal data only for specific research purposes. 
+In dit voorbeeld breekt de onderzoeker de belofte die hij aan de deelnemers heeft gedaan om hun gegevens privé en veilig te houden. Afhankelijk van het type ChatGPT-account kan de ingevoerde informatie een aantal dagen worden bewaard en hebben de beheerders van het AI-systeem er toegang toe. Zij zijn niet bevoegd om de persoonsgegevens van proefpersonen in te zien, dus dit zou een datalek zijn. Het is ook mogelijk dat informatie die in AI-platforms zoals ChatGPT wordt ingevoerd, wordt hergebruikt als trainingsdata. Met andere woorden: het bedrijf gebruikt de gegevens om toekomstige modellen te trainen. Dit is in strijd met de belofte die de onderzoeker heeft gedaan om de persoonsgegevens van deelnemers uitsluitend voor specifieke onderzoeksdoeleinden te gebruiken.
 
-```{admonition} Be aware!
+```{admonition} Let op!
 :class: warning
-Based on these privacy risks, TU Delft’s recommendation for the AI tool Copilot Chat is to only enter public information (not any personal data or confidential information) into the chat.
+Gezien deze privacyrisico’s adviseert de TU Delft om bij het gebruik van de AI-tool Copilot Chat uitsluitend openbare informatie (en geen persoonsgegevens of vertrouwelijke informatie) in de chat in te voeren.
 ```
 <br>
 
 
 
-## Check your understanding
-Read the scenario, then evaluate potential risks in this research project as it's currently designed. 
+## Controleer of je het begrijpt
+Lees het scenario en beoordeel vervolgens de mogelijke risico’s van dit onderzoeksproject zoals het nu is opgezet.
 <br>
 
 <div style="max-width: 900px; margin: auto;">
