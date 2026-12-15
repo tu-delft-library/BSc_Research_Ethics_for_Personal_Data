@@ -1,163 +1,164 @@
-# IV. Risk Prevention & Minimisation 
+# IV. Risicopreventie en -beperking 
 
-In Section III, we looked at risks that can arise when working with personal data.  
+In deel III hebben we gekeken naar risico’s die kunnen ontstaan bij het werken met persoonsgegevens.    
 
-Now, we'll focus on concrete strategies to minimise the risks of re-identification and prevent harm to participants. Evaluating and managing risk is a **key part of ethical research design**. At this point, you must ask: 
+Nu richten we ons op concrete strategieën om de risico's van heridentificatie te minimaliseren en schade aan deelnemers te voorkomen. Het beoordelen en beheersen van risico's is een **essentieel onderdeel van een ethisch onderzoeksontwerp**. Je moet je nu afvragen:
 
 :::{card} 
 :class-card: text-center
-How do I **structure my study** in a way that **prevents each identified risk?** 
+Hoe **zet ik mijn onderzoek zo op** dat **elk geïdentificeerd risico wordt voorkomen?**
 :::
 
-Below, we'll look at **five baseline risk prevention and minimisation strategies** that help to protect the wellbeing, safety, and privacy of your research participants. These five strategies provide a general foundation; however, each researcher must carefully assess the specific characteristics, context, and potential risks of their own study and design prevention and minimisation measures that fit those circumstances. 
+Hieronder bespreken we **vijf basisstrategieën voor risicopreventie en -beperking** die helpen het welzijn, de veiligheid en de privacy van je onderzoeksdeelnemers te beschermen. Deze vijf strategieën vormen een algemene basis; elke onderzoeker moet echter zorgvuldig de specifieke kenmerken, de context en de mogelijke risico’s van zijn of haar eigen onderzoek beoordelen en preventie- en beperkingsmaatregelen bedenken die bij die omstandigheden passen.
 <br>
 <br>
- ## #1: Practice data minimisation  
+ ## #1: Pas gegevensminimalisatie toe  
 
-**Data minimisation** means that you collect only the data that will help you to directly answer your research question(s). When collecting personal data, you should always apply the principle of data minimisation: only collect data that's **relevant to your research goals**. Avoid "going fishing” for any information that you don't absolutely need. If you don't collect it, you don't have to protect it.  
+**Gegevensminimalisatie** houdt in dat je alleen de gegevens verzamelt die je helpen om je onderzoeksvraag (of -vragen) direct te beantwoorden. Bij het verzamelen van persoonsgegevens moet je altijd het principe van gegevensminimalisatie toepassen: verzamel alleen gegevens die **relevant** zijn **voor je onderzoeksdoelen**. Ga niet ‘vissen’ naar informatie die je niet echt nodig hebt. Wat je niet verzamelt, hoef je ook niet te beschermen.
 
-Here are examples of how to adhere to the principle of data minimisation:
+Hier volgen enkele voorbeelden van hoe je het principe van gegevensminimalisatie kunt toepassen:
 
 | **DON'T** |   | **DO** |
 |---|---|---|
-| Ask participants about their exact birthdays | instead... |  Record the age ranges of participants (as long as the range is relevant to answer your research question) | 
-| Collect exact home addresses | instead... | Collect only postal codes or regions (as long as this is sufficient to meet your research goals) |
+| Vraag deelnemers naar hun exacte geboortedatum | in plaats daarvan... |  Noteer de leeftijdscategorieën van de deelnemers (zolang de categorie relevant is voor het beantwoorden van je onderzoeksvraag) | 
+| Verzamel de exacte woonadressen | in plaats daarvan... | Verzamel alleen postcodes of regio’s (zolang dit voldoende is om je onderzoeksdoelen te bereiken) |
 
-## #2: Obtain Consent from Participants  
+## #2: Vraag deelnemers om toestemming  
 
-There are **two ways to get consent** from study participants: permission can be obtained through **direct consent** or **implied consent**.  
+Er zijn **twee manieren om toestemming** van deelnemers aan het onderzoek **te krijgen**: via **directe toestemming** of via **impliciete toestemming**.
 
  
 
-### Direct Consent via an Informed Consent Form  
+### Directe toestemming via een toestemmingsformulier
 
-Researchers use an **informed consent form (ICF)** to obtain **direct consent** from participants. An ICF is often used to manage risks for interviews, surveys, focus groups, ethnographic studies, observations, experiments with human participants, etc. An ICF is **an agreement** between the researcher (you) and the research participant (people from whom you plan to collect personal data). An ICF must communicate clearly to people exactly what they are signing up for and the risks involved. That way, they can make an informed decision about whether to participate in your study. An informed consent form usually adheres to this general structure: 
+Onderzoekers gebruiken een **toestemmingsformulier (ICF)** om **directe toestemming** van deelnemers te krijgen. Een ICF wordt vaak gebruikt om risico’s te beheersen bij interviews, enquêtes, focusgroepen, etnografische onderzoeken, observaties, experimenten met menselijke deelnemers, enzovoort. Een ICF is **een overeenkomst** tussen de onderzoeker (jij) en de onderzoeksdeelnemer (mensen van wie je persoonsgegevens wilt verzamelen). Een ICF moet mensen duidelijk maken waarvoor ze precies tekenen en welke risico’s eraan verbonden zijn. Zo kunnen ze een weloverwogen beslissing nemen over deelname aan je onderzoek. Een toestemmingsformulier volgt doorgaans deze algemene structuur:
 
-- **Introduction:** Explains who you are and lists any research partners in the study. 
+- **Inleiding**: Hierin wordt uitgelegd wie je bent en worden eventuele onderzoekspartners genoemd. 
 
-- **The Topic:** Explains what you are studying and what you want to find out. 
+- **Het onderwerp**: Hierin wordt uitgelegd wat je onderzoekt en wat je wilt achterhalen. 
 
-- **The Protocol:** Explains what you are asking people to do and the potential risks involved with participating. 
+- **Het protocol**: Hierin wordt uitgelegd wat je van de deelnemers verwacht en welke mogelijke risico’s er aan deelname verbonden zijn.
 
-- **The Data:** Describes what type(s) of data will be collected from participants, who will have access to the data/where it will be stored, and the potential risks involved.  
+- **De gegevens**: Hierin wordt beschreven welk(e) soort(en) gegevens er van deelnemers worden verzameld, wie toegang heeft tot de gegevens en waar deze worden opgeslagen, en welke mogelijke risico’s hieraan verbonden zijn.
 
-- **Participants’ Rights:** Explains that participants can exit the study at any time with no negative consequences. It also explains the conditions of data withdrawal, or how/when a participant can request to have their data removed from the larger dataset. 
+- **Rechten van deelnemers**: Hierin wordt uitgelegd dat deelnemers op elk moment uit het onderzoek kunnen stappen zonder negatieve gevolgen. Ook worden de voorwaarden voor het terugtrekken van gegevens uitgelegd, of hoe en wanneer een deelnemer kan verzoeken om zijn of haar gegevens uit de grotere dataset te laten verwijderen.
 
-- **Researcher’s Contact Information:** Gives participants a way to contact you if they have additional questions, concerns or complaints. 
+- **Contactgegevens van de onderzoeker**: Hiermee kunnen deelnemers contact met je opnemen als ze nog vragen, zorgen of klachten hebben. 
 
- - **Participant’s Signature:** Participants are asked to sign to indicate they have read and understand the details in the ICF (this component can include the date).
+ - **Handtekening van de deelnemer**: Deelnemers zetten hun handtekening om aan te geven dat ze de informatie in het ICF hebben gelezen en begrepen (eventueel met datum).
 <br>
 
-**ICF Template and exemplar:** 
+**ICF-sjabloon en voorbeeld:** 
 
 ::::{grid} 2
 :::{grid-item-card}  
-[Download an ICF template](graphics/ICF_Template_BSc.pdf)
-<p style="font-size: x-small;"><em>"ICF template for BSc" by Janine Strandberg is licensed under <a href="https://creativecommons.org/licenses/by/4.0/"target="_blank">CC BY 4.0</a></em></p>
+[Download een ICF-sjabloon](graphics/ICF_Template_BSc.pdf)
+<p style="font-size: x-small;"><em>"ICF-sjabloon voor BSc" door Janine Strandberg valt onder <a href="https://creativecommons.org/licenses/by/4.0/"target="_blank">CC BY 4.0</a></em></p>
 <br>
 :::
 :::{grid-item-card} 
-[Download an ICF exemplar](graphics/ICF_Exemplar.pdf) 
-<p style="font-size: x-small;"><em>"ICF Exemplar" by Bahare Khajepour is licensed under <a href="https://creativecommons.org/licenses/by/4.0/"target="_blank">CC BY 4.0</a></em></p>
+[•	Download een ICF-voorbeeld](graphics/ICF_Exemplar.pdf) 
+<p style="font-size: x-small;"><em>"ICF-voorbeeld" door Bahare Khajepour valt onder <a href="https://creativecommons.org/licenses/by/4.0/"target="_blank">CC BY 4.0</a></em></p>
 <br>
 :::
 :::: 
 
-```{admonition} Be aware!
+```{admonition} Let op!
 :class: warning
-- While the template and exemplar of an ICF can provide a helpful guide, you must craft an ICF that fits **your specific project**.
-- Once an ICF has been filled in by a participant, it will contain directly identifiable personal data (e.g. signature, name) and must be carefully handled and securely stored. 
+- •	Hoewel het sjabloon en het voorbeeld van een ICF een nuttige leidraad kunnen zijn, moet je een ICF opstellen dat aansluit bij **je eigen project**.
+- •	Zodra een ICF door een deelnemer is ingevuld, bevat het direct identificeerbare persoonsgegevens (bijv. handtekening, naam) en moet het zorgvuldig worden behandeld en veilig worden bewaard.
 ```
 <br>
 
 
-### Implied Consent via an Opening Statement 
+### Impliciete toestemming via een inleidende verklaring
 
-An **opening statement** is a way to obtain **implied consent** from participants **without a signed form**. An opening statement is preferable if a survey isn't collecting any directly identifiable personal data. The opening statement is shown on the first page that participants see on survey or questionnaire. Participants are told that if they continue onwards into the survey, they are implying that they agree with and understand the details of the opening statement. The structure and content of an opening statement are similar to an ICF, but a key difference is that an opening statement does not ask participants to give their names or sign their signatures.  
+Een **inleidende verklaring** is een manier om **impliciete toestemming** van deelnemers te verkrijgen **zonder een ondertekend formulier**. Een inleidende verklaring verdient de voorkeur als een enquête geen direct identificeerbare persoonsgegevens verzamelt. De inleidende verklaring staat op de eerste pagina die deelnemers te zien krijgen bij de enquête of vragenlijst. Deelnemers krijgen te horen dat ze, als ze verdergaan met de enquête, daarmee aangeven dat ze de informatie in de inleidende verklaring begrijpen en ermee akkoord gaan. De structuur en inhoud van een inleidende verklaring zijn vergelijkbaar met die van een ICF, maar een belangrijk verschil is dat deelnemers bij een inleidende verklaring niet hoeven te tekenen of hun naam op te geven.
 
-:::{card} Download an exemplar: 
-[Opening Statement Exemplar](graphics/Opening_Statement_Exemplar.pdf)
-<p style="font-size: x-small;"><em>"Opening Statement Exemplar" by TU Delft Library Education Support is licensed under <a href="https://creativecommons.org/licenses/by/4.0/"target="_blank">CC BY 4.0</a></em></p>
+:::{card} Download een voorbeeld: 
+[Voorbeeld van een inleidende verklaring](graphics/Opening_Statement_Exemplar.pdf)
+<p style="font-size: x-small;"><em>"Voorbeeld van een inleidende verklaring" door TU Delft Library Education Support valt onder <a href="https://creativecommons.org/licenses/by/4.0/"target="_blank">CC BY 4.0</a></em></p>
 :::
   
-Again, while the exemplar can provide a helpful guide and give you an idea of general structure, **you must craft an opening statement to fit your specific project**.  
+Ook hier geldt: hoewel het voorbeeld een nuttige leidraad kan zijn en je een idee geeft van de algemene structuur, **moet je een inleidende verklaring opstellen die aansluit bij je eigen project**.
 
 
-## #3: Use secure storage  
+## #3: Gebruik veilige opslag  
 
-**Secure data storage** practices are a **key risk management strategy**. Secure storage protects you against data loss and protects the personal data of research participants from security breaches or leaks. During the planning phase you should already decide where and how you will protect the data against loss and breaches. Here is an overview of secure storage recommendations for BSc students at TU Delft. 
+**Veilige gegevensopslag** is een **belangrijke strategie voor risicobeheer**. Veilige opslag beschermt je tegen gegevensverlies en beschermt de persoonsgegevens van onderzoeksdeelnemers tegen beveiligingsincidenten en lekken. Al tijdens de planningsfase moet je beslissen waar en hoe je de gegevens tegen verlies en lekken gaat beschermen. Hier vind je een overzicht van aanbevelingen voor veilige opslag voor bachelorstudenten aan de TU Delft.
 
-| **Where to store personal data** | **Where NOT to store personal data** |
+| **Waar moet je persoonsgegevens opslaan?** | **Waar je GEEN persoonsgegevens moet opslaan** |
 |---|---|
-|BSc students at TU Delft should use **OneDrive** for secure storage, unless their supervisor has organised access to another secure storage solution (such as a folder on the Project Data (U:) Drive or the SURF Drive).|Commercial third party cloud storage such as Dropbox and Google Drive: Cloud applications such as Google and Dropbox may store data outside the EU, where it could fall under the privacy rules of other countries. They are thus **not approved by TU Delft**, especially for storing personal data.|
-|    |Other platforms such as Overleaf, Miro, and Github. |
-|    |Portable drives such as hard drives and thumb drives: it’s too easy for these to get damaged, to get lost, and fall into the wrong hands.|
-|    |Floating on the desktop of your personal computer: this puts any personal data at risk (not to mention, all your work could get lost if your device gets stolen or broken).| 
+|BSc-studenten aan de TU Delft moeten **OneDrive** gebruiken voor veilige opslag, tenzij hun begeleider toegang heeft geregeld tot een andere veilige opslagoplossing (zoals een map op de Project Data (U:) Drive of de SURF
+Drive).|Commerciële cloudopslag van derden, zoals Dropbox en Google Drive: cloudtoepassingen zoals Google en Dropbox kunnen gegevens buiten de EU opslaan, waar deze onder de privacyregels van andere landen kunnen vallen. Ze zijn daarom **niet goedgekeurd door de TU Delft**, met name voor het opslaan van persoonsgegevens.|
+|    |Andere platforms zoals Overleaf, Miro en
+GitHub. |
+|    |Draagbare opslagmedia zoals harde schijven en USB-sticks: deze kunnen te gemakkelijk beschadigd raken, kwijtraken of in verkeerde handen vallen.|
+|    |Op het bureaublad van je pc: hierdoor lopen alle persoonsgegevens gevaar (en bovendien kan al je werk verloren gaan als je apparaat wordt gestolen of kapotgaat).| 
 
-Check with your supervisor or instructor if you plan to use a storage solution that is not listed above.  
+Overleg met je begeleider of docent als je van plan bent een opslagoplossing te gebruiken die hierboven niet is vermeld.
 
-## #4: Anonymisation and Pseudonymisation  
+## #4: Anonimisering en pseudonimisering  
 
 
-Researchers process data using methods of Anonymisation and Pseudonymisation to help protect participants' identities.  
-
+Onderzoekers verwerken gegevens met behulp van methoden voor anonimisering en pseudonimisering om de identiteit van de deelnemers te beschermen.
  
-### Anonymisation
-**Anonymisation** is the **process of modifying or erasing** all personal data that may be traceable to a unique person so that it is no longer possible to link it back to any specific research participant. Anonymisation is **permanent and irreversible**. After a data set is anonymised it’s no longer considered personal data because the information cannot be traced back to any single participant . Anonymisation makes it possible to store, process, and share the data without the risk of exposing people’s identities.  
+### Anonimisering
+**Anonimisering** is het **proces waarbij** alle persoonsgegevens die tot een specifieke persoon herleidbaar zijn, **worden gewijzigd of gewist**, zodat het niet langer mogelijk is om deze aan een bepaalde onderzoeksdeelnemer te koppelen. Anonimisering is **permanent en onomkeerbaar**. Nadat een dataset is geanonimiseerd, wordt deze niet langer als persoonsgegevens beschouwd, omdat de informatie niet meer tot één deelnemer kan worden herleid. Anonimisering maakt het mogelijk om de gegevens op te slaan, te verwerken en te delen zonder het risico dat de identiteit van personen bekend wordt.
 
-Best practice is not to collect such personal details in the first place if they are not essential to address research questions. But if these details have already been collected, researchers must ensure they get removed as soon as possible so the dataset can no longer be traced back to a specific person. Note: it may be necessary to collect names for the purposes of the informed consent form. And if that's the case, the **informed consent forms** should be **stored in a secure place separate** from the rest of the collected data.  
+De beste werkwijze is om dergelijke persoonsgegevens überhaupt niet te verzamelen als ze niet essentieel zijn voor het beantwoorden van onderzoeksvragen. Maar als deze gegevens al zijn verzameld, moeten onderzoekers ervoor zorgen dat ze zo snel mogelijk worden verwijderd, zodat de dataset niet langer kan worden herleid tot een specifieke persoon. Opmerking: het kan nodig zijn om namen te verzamelen ten behoeve van het toestemmingsformulier. Als dat het geval is, moeten de **toestemmingsformulieren op een veilige plaats worden bewaard, gescheiden** van de rest van de verzamelde gegevens.
 
-```{admonition} Anonymisation: Example #1 
+```{admonition} Anonimisering: voorbeeld #1 
 :class: tip
- A survey aims to measure the job satisfaction of employees at the various branches of a large Dutch bank. Full anonymisation of the survey data means removing personal data that could be linked back to any individual survey taker. For example, the researcher needs to delete details like specific job titles, remove references to specific branch locations, and redact any names of supervisors mentioned in open responses as these details, especially when combined, could make it possible to trace responses back to a specific person.
+ Met een enquête wil een onderzoeker de werktevredenheid meten van medewerkers bij de verschillende vestigingen van een grote Nederlandse bank. Volledige anonimisering van de enquêtegegevens houdt in dat persoonsgegevens worden verwijderd die aan een individuele respondent kunnen worden gekoppeld. De onderzoeker moet bijvoorbeeld details zoals specifieke functietitels verwijderen, verwijzingen naar specifieke vestigingslocaties weglaten en namen van leidinggevenden die in open antwoorden worden genoemd, onleesbaar maken, omdat deze gegevens, vooral in combinatie, het mogelijk zouden kunnen maken om antwoorden aan een specifieke persoon te koppelen.
 ```  
 
-```{admonition} Anonymisation: Example #2 
+```{admonition} Anonimisering: voorbeeld #2 
 :class: tip
- A dataset contains interview transcripts with quotes like “As the only female professor in the Department of Chemical Engineering, I often feel….” This clearly identifies an individual participant. Through anonymisation, the transcript is changed to “As a professor in my department, I often feel….” The reference to a gender and specific department is removed so the statement becomes anonymous and can no longer be traced back to one person. 
-```  
-<br> 
-
-### Pseudonymisation
-Pseudonymisation means that a researcher replaces certain personal data with anonymous identifiers such as number or letter combinations in a way that the personal data can’t point to a specific subject unless they have access to the key (also known as a linkage file). 
-
-```{admonition} Pseudonymisation: Example #1 
-:class: tip
-A researcher transcribed the comments of participants during a focus  group. The researcher records participants’ names in the transcript to be able to distinguish who had said what. To pseudonymise the transcript data, the researcher replaces the participant's names with number codes and creates a key (a separate spreadsheet) that shows the code for each name. This pseudonymised data can be shared with restricted access, and only with participants’ consent. The researcher must store the key separate from the pseudonymised dataset in a secure location and control access to it since the key would allow for the reidentification of participants.  
+ Een dataset bevat transcripties van interviews met uitspraken als “Als enige vrouwelijke professor bij de afdeling Chemische Technologie, heb ik vaak het gevoel…”. Hiermee wordt een individuele deelnemer duidelijk geïdentificeerd. Na anonimisering luidt het transcript: “Als professor bij mijn afdeling heb ik vaak het gevoel…”. De verwijzing naar een geslacht en een specifieke afdeling is verwijderd, zodat de uitspraak anoniem wordt en niet langer aan één persoon kan worden gekoppeld.
 ```  
 <br> 
 
-This example illustrates that **pseudonymisation is reversible (with the key)**. This is why <u>pseudonymised data is still considered personal data.</u>
+### Pseudonimisering
+Pseudonimisering houdt in dat een onderzoeker bepaalde persoonsgegevens vervangt door anonieme identificatiecodes, zoals combinaties van cijfers of letters, op een manier waarbij de persoonsgegevens niet naar een specifieke proefpersoon kunnen verwijzen, tenzij men toegang heeft tot de sleutel (ook wel koppelingsbestand genoemd).
 
-As part of pseudonymisation the researcher can also aggregate the data, replacing specific details with more general categories. For example, a researcher might aggregate the names of specific academic programs by replacing the program names with the name of the faculty.  
-
-```{admonition} Pseudonymisation: Example #2 with aggregation
+```{admonition} Pseudonimisering: voorbeeld #1
 :class: tip
-In the large-scale study of students’ learning experiences across universities, the researchers aggregate detailed programme codes by grouping the participants into general faculty/discipline categories. They also aggregate individual campus and city names into broader regional categories. The researchers then pseudonymise students’ ID numbers by replacing the IDs with random codes. They ensure that the linkage file (the key) is stored separately in a secure location, with access restricted to the minimum necessary project collaborators. The original dataset should get securely archived with strict access controls. 
+ Een onderzoeker heeft de opmerkingen van deelnemers tijdens een focusgroep getranscribeerd. De onderzoeker noteert de namen van de deelnemers in het transcript om te kunnen onderscheiden wie wat heeft gezegd. Om de transcriptgegevens te pseudonimiseren, vervangt de onderzoeker de namen van de deelnemers door cijfercodes en maakt hij een sleutel aan (een aparte spreadsheet) waarin de code voor elke naam staat. Deze gepseudonimiseerde gegevens kunnen met beperkte toegang worden gedeeld, en uitsluitend met toestemming van de deelnemers. De onderzoeker moet de sleutel apart van de gepseudonimiseerde dataset op een veilige locatie bewaren en de toegang ertoe beheren, aangezien de sleutel het mogelijk zou maken om deelnemers opnieuw te identificeren.  
 ```  
 <br> 
 
-Anonymisation and pseudonymisation are **time-intensive processes** that are **done after you've collected the data**. Therefore, we recommend that you design your study to collect only the personal data that you absolutely need to answer your research question(s). 
+Dit voorbeeld illustreert dat **pseudonimisering omkeerbaar is (met de sleutel)**. Daarom worden <u>gepseudonimiseerde gegevens nog steeds beschouwd als persoonsgegevens.</u>
 
-```{admonition} Be aware!
+Als onderdeel van pseudonimisering kan de onderzoeker de gegevens ook aggregeren, waarbij specifieke details worden vervangen door meer algemene categorieën. Een onderzoeker kan bijvoorbeeld de namen van specifieke opleidingen aggregeren door ze te vervangen door de naam van de faculteit.
+
+```{admonition} Pseudonimisering: voorbeeld #2 met aggregatie
+:class: tip
+ In een grootschalig onderzoek naar de leerervaringen van studenten aan verschillende universiteiten aggregeren de onderzoekers gedetailleerde opleidingscodes door de deelnemers te groeperen in algemene faculteits- of vakgebiedcategorieën. Ook aggregeren ze individuele campus- en plaatsnamen tot bredere regionale categorieën. Vervolgens pseudonimiseren de onderzoekers de studentnummers door deze te vervangen door willekeurige codes. Ze zorgen ervoor dat het koppelingsbestand (de sleutel) apart wordt opgeslagen op een beveiligde locatie, waarbij de toegang beperkt blijft tot het strikt noodzakelijke aantal projectmedewerkers. De oorspronkelijke dataset moet veilig worden gearchiveerd met strikte toegangscontroles.
+```  
+<br> 
+
+Anonimisering en pseudonimisering zijn **tijdrovende processen** die **plaatsvinden nadat je de gegevens hebt verzameld**. Daarom raden we je aan je onderzoek zo op te zetten dat je alleen de persoonsgegevens verzamelt die je echt nodig hebt om je onderzoeksvraag (of -vragen) te beantwoorden.
+
+```{admonition} Let op!
 :class: warning
-During the **planning phase** of your research you must already establish whether you will anonymise or pseudonymise participants’ personal data, with a plan for how you will do this. In your opening statement or on your Informed Consent Form you must make it clear to participants how their personal data will be protected.  
+ Al tijdens de **planningsfase** van je onderzoek moet je vaststellen of je de persoonsgegevens van deelnemers gaat anonimiseren of pseudonimiseren, en een plan maken voor hoe je dat gaat doen. In je inleidende verklaring of op je toestemmingsformulier moet je de deelnemers duidelijk maken hoe hun persoonsgegevens worden beschermd.
 ```
 <br>
 
-## #5: Secure sharing through encryption  
+## #5: Veilig delen met versleuteling  
 
-A document containing personal data can be **encrypted** by enabling the **locking function**. The researcher assigns a **“key,”** i.e. a security code or password, and this is necessary to open the document. 
+Een document met persoonsgegevens kan worden **versleuteld** door de **vergrendelingsfunctie** in te schakelen. De onderzoeker wijst een **“sleutel”** toe, d.w.z. een beveiligingscode of wachtwoord, die nodig is om het document te openen.
 
-```{admonition} Encryption: Example
-:class: tip
-In the practice exercises for Section II we learned about Femke, the researcher who is collecting data about the experiences of immigrants to the Netherlands. We learned that to act ethically and to protect the identities of her research participants, Femke needs to collect signed informed consent forms and keep the paper copies secure until they are digitized. Next, Femke must move the digital forms into a folder that is separate from the rest of the research data. And she must also **encrypt** or password-protect the folder containing the digitized IFCs: she right clicks on the folder to adjust the folder's properties, clicks on the Security tab, and edits the user permissions. Femke makes herself the only user with access to the folder, and adjusts the settings to require a passcode that only she knows.     
+```{admonition} Versleuteling: voorbeeld
+:class: 
+ In de praktijkoefeningen voor Deel II hebben we kennisgemaakt met Femke, de onderzoeker die gegevens verzamelt over de ervaringen van immigranten in Nederland. We hebben geleerd dat Femke, om ethisch te handelen en de identiteit van haar onderzoeksdeelnemers te beschermen, ondertekende toestemmingsformulieren moet verzamelen en de papieren exemplaren veilig moet bewaren totdat ze zijn gedigitaliseerd. Vervolgens moet Femke de digitale formulieren verplaatsen naar een map die gescheiden is van de rest van de onderzoeksgegevens. Ook moet ze de map met de gedigitaliseerde toestemmingsformulieren **versleutelen** of met een wachtwoord beveiligen: ze klikt met de rechtermuisknop op de map om de eigenschappen ervan aan te passen, klikt op het tabblad ‘Beveiliging’ en bewerkt de gebruikersrechten. Femke stelt zichzelf in als de enige gebruiker met toegang tot de map en past de instellingen zo aan dat er een toegangscode vereist is die alleen zij kent.
 ```
 <br>
 
-## Scenario: Video   
+## Scenario: video   
 
-Let's revisit Paula's research project and see how she evaluates and minimises elements of risk: 
+We kijken nog eens naar het onderzoeksproject van Paula en zien hoe zij risico’s beoordeelt en beperkt:
 <br>
 
 
@@ -172,39 +173,39 @@ allowfullscreen
 
 <br>
 
-:::{dropdown} Click this box to read the full script for Part II:
-**Part II:**   
+:::{dropdown} Klik op dit vakje om het volledige script voor deel II te lezen:
+**Deel II:**   
 
-Let's revisit Paula's project to see how she evaluates and prevents risk. Once Paula has determined that she'll be working with indirectly identifiable personal data, she must ask herself the next ethical questions: 
-- **In what way(s) could my planned methods of data collection, data storage, processing, or sharing cause harm to the people involved in my study?**
-- **And how do I structure my study in a way that prevents or mitigates each identified risk?**   
+We kijken nog eens naar Paula’s project om te zien hoe zij risico’s beoordeelt en voorkomt. Zodra Paula heeft vastgesteld dat ze met indirect identificeerbare persoonsgegevens gaat werken, moet ze zichzelf de volgende ethische vragen stellen:
+- **Op welke manier(en) zouden mijn geplande methoden voor het verzamelen, opslaan, verwerken of delen van gegevens schade kunnen toebrengen aan de mensen die bij mijn onderzoek betrokken zijn?**
+- **En hoe zet ik mijn onderzoek zo op dat elk geïdentificeerd risico wordt voorkomen of beperkt?**   
 
-**Identified Risk #1: Vulnerable Subjects** 
+**Geïdentificeerd risico nr. 1: kwetsbare proefpersonen** 
 
-For example, Paula is teaching in one of the programs where she plans to collect data from students. She is involved in assigning scores for final assessments. This sub-group of student participants is vulnerable subjects due to the power imbalance between them and Paula. A risk prevention strategy would be to clearly explain in the opening statement for the survey that although direct personal identifiers won't be collected, there remains a small risk that respondents could be indirectly identified. If that happens, students’ grades will not be impacted by their responses. The opening statement for the survey must communicate clearly with students that their participation is entirely voluntary and will have no impact on their grades.  
+Paula geeft bijvoorbeeld les in een van de opleidingen waar ze van plan is gegevens van studenten te verzamelen. Ze is betrokken bij het toekennen van cijfers voor eindtoetsen. Deze subgroep van deelnemende studenten bestaat uit kwetsbare proefpersonen vanwege de machtsongelijkheid tussen hen en Paula. Een risicopreventiestrategie zou zijn om in de inleidende verklaring van de enquête duidelijk uit te leggen dat, hoewel er geen directe identificatiegegevens worden verzameld, er toch een klein risico bestaat dat respondenten indirect kunnen worden geïdentificeerd. Mocht dat gebeuren, dan hebben hun antwoorden geen invloed op hun cijfers. De inleidende verklaring van de enquête moet de studenten duidelijk maken dat hun deelname volledig vrijwillig is en geen invloed heeft op hun cijfers.
 
-**Identified Risk #2: Potential Reidentification & Special Categories** 
+**Geïdentificeerd risico nr. 2: mogelijke heridentificatie en bijzondere categorieën** 
 
-Paula already intends to practice data minimization, having decided not to collect last names or student ID numbers. However, she predicts that individual students could still be reidentified through combinations of indirect identifiers. She also thinks it's possible that some students will disclose information about their medical conditions or health history as a reason for schedule adjustments. Such details would fall under special categories of personal data which are highly sensitive and require extra protection. 
+Paula is al van plan om gegevensminimalisatie toe te passen: ze heeft besloten geen achternamen of studentnummers te verzamelen. Ze verwacht echter dat individuele studenten toch nog opnieuw kunnen worden geïdentificeerd door combinaties van indirecte identificatiegegevens. Ze denkt ook dat sommige studenten misschien informatie over hun medische aandoeningen of gezondheidsgeschiedenis zullen delen als reden voor aanpassingen in het rooster. Zulke details vallen onder de bijzondere categorieën persoonsgegevens, die zeer gevoelig zijn en extra bescherming vereisen.
 
-Paula's predictions are accurate! In the electrical engineering  programme, there is a final-year student who requested schedule adjustments for health-related reasons. The student is taking medications to manage an auto-immune disorder, and she often experiences side effects from the meds in the morning. As a result, she has been unable to attend morning lectures, and she requested a later lecture time. If Paula shares the data with her research group, it will be possible to identify exactly which responses belong to this student based on the combination of her year, academic programme, and the health details she shared in her response. The student's responses will then disclose her specific, sensitive health information, and that may affect how she is treated by staff. Paula knows that she has a responsibility to safeguard sensitive information and to protect the privacy of her participants. She must do further risk evaluation and make a plan to minimize these risks.   
+Paula’s voorspellingen kloppen! In de opleiding elektrotechniek zit een laatstejaarsstudente die om gezondheidsredenen om aanpassingen in haar rooster heeft gevraagd. De studente gebruikt medicijnen voor de behandeling van een auto-immuunziekte en heeft ’s ochtends vaak last van bijwerkingen van die medicijnen. Daardoor kon ze de ochtendcolleges niet bijwonen en heeft ze gevraagd om een later collegetijdstip. Als Paula de gegevens met haar onderzoeksgroep deelt, is het mogelijk om precies te achterhalen welke antwoorden van deze studente afkomstig zijn, op basis van de combinatie van haar studiejaar, opleiding en de gezondheidsgegevens die ze in haar antwoord heeft gedeeld. De antwoorden van de studente onthullen dan haar specifieke, gevoelige gezondheidsinformatie, en dat kan van invloed zijn op hoe medewerkers haar behandelen. Paula weet dat zij de verantwoordelijkheid heeft om gevoelige informatie te beveiligen en de privacy van haar deelnemers te beschermen. Ze moet de risico’s verder beoordelen en een plan opstellen om ze zo veel mogelijk te beperken.
 
-Paula decides that she will minimize the risk of re-identification by aggregating the reasons for schedule changes: she will code the open responses from students into general categories such as "medical reasons," "scheduling conflict," or "personal preferences".  
+Paula besluit dat ze het risico op heridentificatie zal minimaliseren door de redenen voor roosterwijzigingen te aggregeren: ze zal de open antwoorden van studenten coderen in algemene categorieën zoals "medische redenen”, "roosterconflict” of "persoonlijke voorkeuren”.
 
-That way it will be much harder to match any indirect identifiers that were shared in the open response data back to individual students.  
+Op die manier wordt het veel moeilijker om indirecte identificatiegegevens die in de open antwoorden zijn gedeeld, aan individuele studenten te koppelen.
 
-**Identified Risk #3: Data Breaches** 
+**Geïdentificeerd risico nr. 3: datalekken** 
 
-Paula wants to make sure the data doesn't fall into the wrong hands. To avoid data breaches, Paula will share only the aggregated version of the dataset with the members of her research group. In addition, she will encrypt all files shared with her research group, creating a password for the file containing the survey data. She will not share the raw responses from individual students. Instead, she will store the raw responses in an encrypted folder separately from the aggregated data. She will be the only one with access to this folder. 
+Paula wil ervoor zorgen dat de gegevens niet in verkeerde handen vallen. Om datalekken te voorkomen, zal Paula alleen de geaggregeerde versie van de dataset delen met de leden van haar onderzoeksgroep. Daarnaast zal ze alle bestanden die ze met haar onderzoeksgroep deelt, versleutelen en een wachtwoord instellen voor het bestand met de enquêtegegevens. Ze zal de ruwe antwoorden van individuele studenten niet delen. In plaats daarvan zal ze de ruwe antwoorden opslaan in een versleutelde map, gescheiden van de geaggregeerde gegevens. Zij zal de enige zijn die toegang heeft tot deze map.
 
-In this scenario, Paula evaluated potential risks within her project and chose prevention measures for each. Once she launches her research, she needs to be aware that there could still be risks of reidentification beyond her imagination. If unanticipated risks do arise, she must re-evaluate her methods and introduce further measures to protect her participants. 
+In dit scenario heeft Paula de mogelijke risico’s binnen haar project geëvalueerd en voor elk daarvan preventieve maatregelen gekozen. Zodra ze met haar onderzoek begint, moet ze zich ervan bewust zijn dat er nog steeds risico’s op heridentificatie kunnen zijn waaraan ze niet heeft gedacht. Als er zich onverwachte risico’s voordoen, moet ze haar methoden opnieuw evalueren en aanvullende maatregelen nemen om haar deelnemers te beschermen.
 
-By Considering all these risks, Paula makes sure she doesn't cause any unintended harm to the people involved in the study. 
+Door al deze risico’s in overweging te nemen, zorgt Paula ervoor dat ze de mensen die bij het onderzoek betrokken zijn geen onbedoelde schade berokkent.
 :::
 <br>
 
-## Check for understanding  
-Complete the practice questions to check your understanding of risk prevention and minimisation strategies. 
+## Controleer of je het begrijpt  
+Maak de oefenvragen om te controleren of je de strategieën voor risicopreventie en -beperking begrijpt.
 <br>
 
 ```{h5p} https://tudelft.h5p.com/content/1293075562790455097
