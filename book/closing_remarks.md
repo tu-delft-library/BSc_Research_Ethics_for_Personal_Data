@@ -1,32 +1,32 @@
-# Closing Remarks 
+# Afsluitende opmerkingen 
 
-## Review Learning Goals 
-Thank you for participating in this mini-module, BSc Research Ethics for Personal Data! We aimed to provide information, examples, and practice opportunities so that you could develop core skills and knowledge necessary to work ethically with personal data. This information will apply when you do projects involving human participants. It will be helpful to refer back to when you start your BEP.  
+## Terugblik op de leerdoelen 
+Hartelijk dank voor je deelname aan deze minimodule, BSc Onderzoeksethiek voor persoonsgegevens! Ons doel was om je informatie, voorbeelden en oefenmogelijkheden aan te reiken, zodat je de kernvaardigheden en kennis kunt ontwikkelen die nodig zijn om op ethische wijze met persoonsgegevens om te gaan. Je hebt deze informatie nodig wanneer je projecten uitvoert waarbij menselijke deelnemers betrokken zijn. Het is handig om hier nog eens op terug te grijpen wanneer je aan je afstudeerproject (BEP) begint.  
 <br>
 
-  - In  <a href="https://tu-delft-library.github.io/BSc_Research_Ethics_for_Personal_Data/main/defining_personal_data.html" target="_blank">Section I</a>, we discussed the **definition of personal data**. We learned how to distinguish between **directly and and indirectly identifiable** personal research data.
+  - In  <a href="https://tu-delft-library.github.io/BSc_Research_Ethics_for_Personal_Data/main/defining_personal_data.html" target="_blank">deel I</a> hebben we de **definitie van persoonsgegevens** besproken. We hebben geleerd hoe we onderscheid kunnen maken tussen **direct en indirect identificeerbare** persoonsgegevens in onderzoek. 
 <br>
 
-  - In  <a href="https://tu-delft-library.github.io/BSc_Research_Ethics_for_Personal_Data/main/guiding_questions.html" target="_blank">Section II</a>, we built familiarity with **ethical questions** that researchers pose **before collecting personal data**. Through a video we saw a scenario in which a researcher applies these questions while designing a project that will involve human participants. 
+  - In  <a href="https://tu-delft-library.github.io/BSc_Research_Ethics_for_Personal_Data/main/guiding_questions.html" target="_blank">deel II</a> hebben we ons vertrouwd gemaakt met **ethische vragen** die onderzoekers zich stellen **voordat ze persoonsgegevens verzamelen**. Aan de hand van een video hebben we een scenario gezien waarin een onderzoeker deze vragen toepast bij het opzetten van een project waarbij menselijke deelnemers betrokken zijn.
 <br>
 
-  - In <a href="https://tu-delft-library.github.io/BSc_Research_Ethics_for_Personal_Data/main/risks.html" target="_blank">Section III</a>, we looked at examples of why all human research data must be **handled carefully**, both from an ethical and legal perspective. We learned how to pre-evaluate for **risks that can arise** when working with human research participants and personal data. We learned that some types of personal data carry **increased risk**, including **vulnerable subjects** and **special categories** of personal data. 
+  - In <a href="https://tu-delft-library.github.io/BSc_Research_Ethics_for_Personal_Data/main/risks.html" target="_blank">deel III</a> hebben we voorbeelden bekeken die laten zien waarom alle onderzoeksgegevens over mensen **zorgvuldig moeten worden behandeld**, zowel vanuit ethisch als juridisch perspectief. We hebben geleerd hoe we vooraf **risico’s** kunnen beoordelen **die kunnen ontstaan** bij het werken met menselijke proefpersonen en persoonsgegevens. We hebben geleerd dat sommige soorten persoonsgegevens een **verhoogd risico** met zich meebrengen, waaronder **kwetsbare proefpersonen** en **bijzondere categorieën** persoonsgegevens.
 <br>
 
-  - In <a href="https://tu-delft-library.github.io/BSc_Research_Ethics_for_Personal_Data/main/risk_mitigation.html" target="_blank">Section IV</a>, we examined how to **prevent and minimise risks** related to collecting, processing, and storing personal data. We revisited the video scenario of the researcher and saw how she applies minimisation strategies to avoid harming her participants. 
+  - In <a href="https://tu-delft-library.github.io/BSc_Research_Ethics_for_Personal_Data/main/risk_mitigation.html" target="_blank">deel IV</a> hebben we bekeken hoe je risico’s bij het verzamelen, verwerken en opslaan van persoonsgegevens kunt **voorkomen en zo veel mogelijk kunt beperken**. We hebben het videoscenario van de onderzoeker nog eens bekeken en zagen hoe zij strategieën voor risicobeperking toepast om schade aan haar deelnemers te voorkomen.
 <br>
 
-  - In <a href="https://tu-delft-library.github.io/BSc_Research_Ethics_for_Personal_Data/main/institutional_policies.html" target="_blank">Section V</a>, we built familiarity with **institutional policies and procedures at TU Delft** for working with personal data. We looked at **the role of the HREC** and the HREC's **application process** and identified who to approach with questions.   
+  - In <a href="https://tu-delft-library.github.io/BSc_Research_Ethics_for_Personal_Data/main/institutional_policies.html" target="_blank">deel V</a> hebben we ons vertrouwd gemaakt met **het beleid en de procedures van de TU Delft** voor het werken met persoonsgegevens. We hebben gekeken naar **de rol van de HREC** en de **aanvraagprocedure** bij de HREC, en hebben vastgesteld bij wie we terechtkunnen met vragen. 
 <br>
 
 
-## Feedback Survey 
+## Feedbackenquête 
 
-:::{card} Please share your feedback 
-We would greatly appreciate your input to help make these materials better. Click the blue button below to participate in this brief survey: 
+:::{card} Deel je feedback 
+We horen graag wat je ervan vindt, zodat we dit materiaal kunnen verbeteren. Klik op de blauwe knop hieronder om deel te nemen aan deze korte enquête:
 ```{button-link} https://tudelft.fra1.qualtrics.com/jfe/form/SV_9yN8Kbwj6aVqzaK
 :color: primary
 FEEDBACK SURVEY
 ```
 :::
-Please contact Data Literacy Project leader Paige Folsom with additional questions or to suggest edits and revisions: p.m.folsom@tudelft.nl
+Neem contact op met Paige Folsom, projectleider van het Data Literacy Project, als je nog vragen hebt of wijzigingen wilt voorstellen: p.m.folsom@tudelft.nl
