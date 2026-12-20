@@ -57,7 +57,7 @@ Onderzoekers gebruiken een **toestemmingsformulier (ICF)** om **directe toestemm
 <br>
 :::
 :::{grid-item-card} 
-[•	Download een ICF-voorbeeld](graphics/ICF_Exemplar.pdf) 
+[Download een ICF-voorbeeld](graphics/ICF_Exemplar.pdf) 
 <p style="font-size: x-small;"><em>"ICF-voorbeeld" door Bahare Khajepour valt onder <a href="https://creativecommons.org/licenses/by/4.0/"target="_blank">CC BY 4.0</a></em></p>
 <br>
 :::
