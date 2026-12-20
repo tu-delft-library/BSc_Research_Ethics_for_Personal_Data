@@ -13,7 +13,7 @@ Onderzoekers van de TU Delft die van plan zijn te werken met **gegevens over of 
 
 ```{admonition} Tip voor het bekijken van het stroomschema
 :class: tip
-Voor een optimale weergave van het stroomschema raden we je aan [het stroomschema te downloaden ](graphics/HREC_flowchart_pdf.pdf) en het te bekijken op een apparaat met een groter scherm.
+Voor een optimale weergave van het stroomschema raden we je aan [het stroomschema te downloaden ](graphics/HREC_Stroomdiagram_NL_20261217.pdf) en het te bekijken op een apparaat met een groter scherm.
 ```
 ```{iframe} ../graphics/HREC_Stroomdiagram_NL_20261217.pdf
 :width: 100%
